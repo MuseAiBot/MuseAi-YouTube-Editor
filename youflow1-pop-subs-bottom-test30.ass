@@ -1,0 +1,88 @@
+[Script Info]
+Title: YouFlow 1 pop-up test BOTTOM - Nov 20 18-24-20 first 30s
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: PopBold,DejaVu Sans,64,&H00FFFFFF,&H0000FFFF,&H00000000,&HFF000000,1,0,0,0,100,100,0,0,1,4,2,2,40,40,70,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.05,0:00:00.83,PopBold,,0,0,0,,{\fscx80\fscy80\t(0,120,\fscx110\fscy110)\t(120,300,\fscx100\fscy100)}{\c&H00FFFF&}Alright,
+Dialogue: 0,0:00:00.99,0:00:01.17,PopBold,,0,0,0,,{\fscx80\fscy80\t(0,120,\fscx110\fscy110)\t(120,300,\fscx100\fscy100)}{\c&HFFFFFF&}Alright, {\c&H00FFFF&}so
+Dialogue: 0,0:00:01.17,0:00:01.43,PopBold,,0,0,0,,{\fscx80\fscy80\t(0,120,\fscx110\fscy110)\t(120,300,\fscx100\fscy100)}{\c&HFFFFFF&}Alright, {\c&HFFFFFF&}so {\c&H00FFFF&}I've
+Dialogue: 0,0:00:01.43,0:00:01.59,PopBold,,0,0,0,,{\fscx80\fscy80\t(0,120,\fscx110\fscy110)\t(120,300,\fscx100\fscy100)}{\c&HFFFFFF&}Alright, {\c&HFFFFFF&}so {\c&HFFFFFF&}I've {\c&H00FFFF&}been
+Dialogue: 0,0:00:01.59,0:00:02.09,PopBold,,0,0,0,,{\fscx80\fscy80\t(0,120,\fscx110\fscy110)\t(120,300,\fscx100\fscy100)}{\c&H00FFFF&}watching
+Dialogue: 0,0:00:02.09,0:00:02.75,PopBold,,0,0,0,,{\fscx80\fscy80\t(0,120,\fscx110\fscy110)\t(120,300,\fscx100\fscy100)}{\c&HFFFFFF&}watching {\c&H00FFFF&}the
+Dialogue: 0,0:00:02.75,0:00:04.87,PopBold,,0,0,0,,{\fscx80\fscy80\t(0,120,\fscx110\fscy110)\t(120,300,\fscx100\fscy100)}{\c&HFFFFFF&}watching {\c&HFFFFFF&}the {\c&H00FFFF&}TBH
+Dialogue: 0,0:00:04.87,0:00:06.37,PopBold,,0,0,0,,{\fscx80\fscy80\t(0,120,\fscx110\fscy110)\t(120,300,\fscx100\fscy100)}{\c&HFFFFFF&}watching {\c&HFFFFFF&}the {\c&HFFFFFF&}TBH {\c&H00FFFF&}video
+Dialogue: 0,0:00:06.37,0:00:07.09,PopBold,,0,0,0,,{\fscx80\fscy80\t(0,120,\fscx110\fscy110)\t(120,300,\fscx100\fscy100)}{\c&H00FFFF&}titled
+Dialogue: 0,0:00:07.09,0:00:07.83,PopBold,,0,0,0,,{\fscx80\fscy80\t(0,120,\fscx110\fscy110)\t(120,300,\fscx100\fscy100)}{\c&HFFFFFF&}titled {\c&H00FFFF&}the
+Dialogue: 0,0:00:07.83,0:00:08.05,PopBold,,0,0,0,,{\fscx80\fscy80\t(0,120,\fscx110\fscy110)\t(120,300,\fscx100\fscy100)}{\c&HFFFFFF&}titled {\c&HFFFFFF&}the {\c&H00FFFF&}HD
+Dialogue: 0,0:00:08.05,0:00:08.53,PopBold,,0,0,0,,{\fscx80\fscy80\t(0,120,\fscx110\fscy110)\t(120,300,\fscx100\fscy100)}{\c&HFFFFFF&}titled {\c&HFFFFFF&}the {\c&HFFFFFF&}HD {\c&H00FFFF&}situation
+Dialogue: 0,0:00:08.53,0:00:08.93,PopBold,,0,0,0,,{\fscx80\fscy80\t(0,120,\fscx110\fscy110)\t(120,300,\fscx100\fscy100)}{\c&H00FFFF&}got
+Dialogue: 0,0:00:08.93,0:00:09.43,PopBold,,0,0,0,,{\fscx80\fscy80\t(0,120,\fscx110\fscy110)\t(120,300,\fscx100\fscy100)}{\c&HFFFFFF&}got {\c&H00FFFF&}worse
+Dialogue: 0,0:00:09.43,0:00:09.97,PopBold,,0,0,0,,{\fscx80\fscy80\t(0,120,\fscx110\fscy110)\t(120,300,\fscx100\fscy100)}{\c&HFFFFFF&}got {\c&HFFFFFF&}worse {\c&H00FFFF&}and
+Dialogue: 0,0:00:09.97,0:00:10.23,PopBold,,0,0,0,,{\fscx80\fscy80\t(0,120,\fscx110\fscy110)\t(120,300,\fscx100\fscy100)}{\c&HFFFFFF&}got {\c&HFFFFFF&}worse {\c&HFFFFFF&}and {\c&H00FFFF&}it's
+Dialogue: 0,0:00:10.23,0:00:10.41,PopBold,,0,0,0,,{\fscx80\fscy80\t(0,120,\fscx110\fscy110)\t(120,300,\fscx100\fscy100)}{\c&H00FFFF&}actually
+Dialogue: 0,0:00:10.41,0:00:10.63,PopBold,,0,0,0,,{\fscx80\fscy80\t(0,120,\fscx110\fscy110)\t(120,300,\fscx100\fscy100)}{\c&HFFFFFF&}actually {\c&H00FFFF&}pretty
+Dialogue: 0,0:00:10.63,0:00:11.13,PopBold,,0,0,0,,{\fscx80\fscy80\t(0,120,\fscx110\fscy110)\t(120,300,\fscx100\fscy100)}{\c&HFFFFFF&}actually {\c&HFFFFFF&}pretty {\c&H00FFFF&}funny
+Dialogue: 0,0:00:11.13,0:00:11.55,PopBold,,0,0,0,,{\fscx80\fscy80\t(0,120,\fscx110\fscy110)\t(120,300,\fscx100\fscy100)}{\c&HFFFFFF&}actually {\c&HFFFFFF&}pretty {\c&HFFFFFF&}funny {\c&H00FFFF&}and
+Dialogue: 0,0:00:11.55,0:00:11.99,PopBold,,0,0,0,,{\fscx80\fscy80\t(0,120,\fscx110\fscy110)\t(120,300,\fscx100\fscy100)}{\c&H00FFFF&}they
+Dialogue: 0,0:00:11.99,0:00:12.31,PopBold,,0,0,0,,{\fscx80\fscy80\t(0,120,\fscx110\fscy110)\t(120,300,\fscx100\fscy100)}{\c&HFFFFFF&}they {\c&H00FFFF&}called
+Dialogue: 0,0:00:12.31,0:00:12.75,PopBold,,0,0,0,,{\fscx80\fscy80\t(0,120,\fscx110\fscy110)\t(120,300,\fscx100\fscy100)}{\c&HFFFFFF&}they {\c&HFFFFFF&}called {\c&H00FFFF&}the
+Dialogue: 0,0:00:12.75,0:00:13.05,PopBold,,0,0,0,,{\fscx80\fscy80\t(0,120,\fscx110\fscy110)\t(120,300,\fscx100\fscy100)}{\c&HFFFFFF&}they {\c&HFFFFFF&}called {\c&HFFFFFF&}the {\c&H00FFFF&}glam
+Dialogue: 0,0:00:13.05,0:00:13.85,PopBold,,0,0,0,,{\fscx80\fscy80\t(0,120,\fscx110\fscy110)\t(120,300,\fscx100\fscy100)}{\c&H00FFFF&}girl
+Dialogue: 0,0:00:13.85,0:00:14.39,PopBold,,0,0,0,,{\fscx80\fscy80\t(0,120,\fscx110\fscy110)\t(120,300,\fscx100\fscy100)}{\c&HFFFFFF&}girl {\c&H00FFFF&}a
+Dialogue: 0,0:00:14.39,0:00:14.59,PopBold,,0,0,0,,{\fscx80\fscy80\t(0,120,\fscx110\fscy110)\t(120,300,\fscx100\fscy100)}{\c&HFFFFFF&}girl {\c&HFFFFFF&}a {\c&H00FFFF&}girl
+Dialogue: 0,0:00:14.59,0:00:14.87,PopBold,,0,0,0,,{\fscx80\fscy80\t(0,120,\fscx110\fscy110)\t(120,300,\fscx100\fscy100)}{\c&HFFFFFF&}girl {\c&HFFFFFF&}a {\c&HFFFFFF&}girl {\c&H00FFFF&}with
+Dialogue: 0,0:00:14.87,0:00:15.17,PopBold,,0,0,0,,{\fscx80\fscy80\t(0,120,\fscx110\fscy110)\t(120,300,\fscx100\fscy100)}{\c&H00FFFF&}a
+Dialogue: 0,0:00:15.17,0:00:15.53,PopBold,,0,0,0,,{\fscx80\fscy80\t(0,120,\fscx110\fscy110)\t(120,300,\fscx100\fscy100)}{\c&HFFFFFF&}a {\c&H00FFFF&}microwave
+Dialogue: 0,0:00:15.53,0:00:16.05,PopBold,,0,0,0,,{\fscx80\fscy80\t(0,120,\fscx110\fscy110)\t(120,300,\fscx100\fscy100)}{\c&HFFFFFF&}a {\c&HFFFFFF&}microwave {\c&H00FFFF&}which
+Dialogue: 0,0:00:16.05,0:00:16.53,PopBold,,0,0,0,,{\fscx80\fscy80\t(0,120,\fscx110\fscy110)\t(120,300,\fscx100\fscy100)}{\c&HFFFFFF&}a {\c&HFFFFFF&}microwave {\c&HFFFFFF&}which {\c&H00FFFF&}I
+Dialogue: 0,0:00:16.53,0:00:16.83,PopBold,,0,0,0,,{\fscx80\fscy80\t(0,120,\fscx110\fscy110)\t(120,300,\fscx100\fscy100)}{\c&H00FFFF&}thought
+Dialogue: 0,0:00:16.83,0:00:17.11,PopBold,,0,0,0,,{\fscx80\fscy80\t(0,120,\fscx110\fscy110)\t(120,300,\fscx100\fscy100)}{\c&HFFFFFF&}thought {\c&H00FFFF&}that
+Dialogue: 0,0:00:17.11,0:00:17.23,PopBold,,0,0,0,,{\fscx80\fscy80\t(0,120,\fscx110\fscy110)\t(120,300,\fscx100\fscy100)}{\c&HFFFFFF&}thought {\c&HFFFFFF&}that {\c&H00FFFF&}she
+Dialogue: 0,0:00:17.23,0:00:17.41,PopBold,,0,0,0,,{\fscx80\fscy80\t(0,120,\fscx110\fscy110)\t(120,300,\fscx100\fscy100)}{\c&HFFFFFF&}thought {\c&HFFFFFF&}that {\c&HFFFFFF&}she {\c&H00FFFF&}was
+Dialogue: 0,0:00:17.41,0:00:17.63,PopBold,,0,0,0,,{\fscx80\fscy80\t(0,120,\fscx110\fscy110)\t(120,300,\fscx100\fscy100)}{\c&H00FFFF&}so
+Dialogue: 0,0:00:17.63,0:00:17.85,PopBold,,0,0,0,,{\fscx80\fscy80\t(0,120,\fscx110\fscy110)\t(120,300,\fscx100\fscy100)}{\c&HFFFFFF&}so {\c&H00FFFF&}crazy
+Dialogue: 0,0:00:17.85,0:00:18.19,PopBold,,0,0,0,,{\fscx80\fscy80\t(0,120,\fscx110\fscy110)\t(120,300,\fscx100\fscy100)}{\c&HFFFFFF&}so {\c&HFFFFFF&}crazy {\c&H00FFFF&}as
+Dialogue: 0,0:00:18.19,0:00:18.35,PopBold,,0,0,0,,{\fscx80\fscy80\t(0,120,\fscx110\fscy110)\t(120,300,\fscx100\fscy100)}{\c&HFFFFFF&}so {\c&HFFFFFF&}crazy {\c&HFFFFFF&}as {\c&H00FFFF&}I
+Dialogue: 0,0:00:18.35,0:00:18.53,PopBold,,0,0,0,,{\fscx80\fscy80\t(0,120,\fscx110\fscy110)\t(120,300,\fscx100\fscy100)}{\c&H00FFFF&}got
+Dialogue: 0,0:00:18.53,0:00:18.91,PopBold,,0,0,0,,{\fscx80\fscy80\t(0,120,\fscx110\fscy110)\t(120,300,\fscx100\fscy100)}{\c&HFFFFFF&}got {\c&H00FFFF&}in
+Dialogue: 0,0:00:18.91,0:00:19.27,PopBold,,0,0,0,,{\fscx80\fscy80\t(0,120,\fscx110\fscy110)\t(120,300,\fscx100\fscy100)}{\c&HFFFFFF&}got {\c&HFFFFFF&}in {\c&H00FFFF&}anyways
+Dialogue: 0,0:00:19.27,0:00:20.41,PopBold,,0,0,0,,{\fscx80\fscy80\t(0,120,\fscx110\fscy110)\t(120,300,\fscx100\fscy100)}{\c&HFFFFFF&}got {\c&HFFFFFF&}in {\c&HFFFFFF&}anyways {\c&H00FFFF&}so
+Dialogue: 0,0:00:20.41,0:00:20.67,PopBold,,0,0,0,,{\fscx80\fscy80\t(0,120,\fscx110\fscy110)\t(120,300,\fscx100\fscy100)}{\c&H00FFFF&}you
+Dialogue: 0,0:00:20.67,0:00:21.23,PopBold,,0,0,0,,{\fscx80\fscy80\t(0,120,\fscx110\fscy110)\t(120,300,\fscx100\fscy100)}{\c&HFFFFFF&}you {\c&H00FFFF&}know
+Dialogue: 0,0:00:21.23,0:00:21.69,PopBold,,0,0,0,,{\fscx80\fscy80\t(0,120,\fscx110\fscy110)\t(120,300,\fscx100\fscy100)}{\c&HFFFFFF&}you {\c&HFFFFFF&}know {\c&H00FFFF&}now
+Dialogue: 0,0:00:21.69,0:00:21.95,PopBold,,0,0,0,,{\fscx80\fscy80\t(0,120,\fscx110\fscy110)\t(120,300,\fscx100\fscy100)}{\c&HFFFFFF&}you {\c&HFFFFFF&}know {\c&HFFFFFF&}now {\c&H00FFFF&}that
+Dialogue: 0,0:00:21.95,0:00:22.25,PopBold,,0,0,0,,{\fscx80\fscy80\t(0,120,\fscx110\fscy110)\t(120,300,\fscx100\fscy100)}{\c&H00FFFF&}I
+Dialogue: 0,0:00:22.25,0:00:22.51,PopBold,,0,0,0,,{\fscx80\fscy80\t(0,120,\fscx110\fscy110)\t(120,300,\fscx100\fscy100)}{\c&HFFFFFF&}I {\c&H00FFFF&}see
+Dialogue: 0,0:00:22.51,0:00:22.75,PopBold,,0,0,0,,{\fscx80\fscy80\t(0,120,\fscx110\fscy110)\t(120,300,\fscx100\fscy100)}{\c&HFFFFFF&}I {\c&HFFFFFF&}see {\c&H00FFFF&}what
+Dialogue: 0,0:00:22.75,0:00:23.13,PopBold,,0,0,0,,{\fscx80\fscy80\t(0,120,\fscx110\fscy110)\t(120,300,\fscx100\fscy100)}{\c&HFFFFFF&}I {\c&HFFFFFF&}see {\c&HFFFFFF&}what {\c&H00FFFF&}it's
+Dialogue: 0,0:00:23.13,0:00:23.43,PopBold,,0,0,0,,{\fscx80\fscy80\t(0,120,\fscx110\fscy110)\t(120,300,\fscx100\fscy100)}{\c&H00FFFF&}like
+Dialogue: 0,0:00:23.43,0:00:23.77,PopBold,,0,0,0,,{\fscx80\fscy80\t(0,120,\fscx110\fscy110)\t(120,300,\fscx100\fscy100)}{\c&HFFFFFF&}like {\c&H00FFFF&}to
+Dialogue: 0,0:00:23.77,0:00:23.95,PopBold,,0,0,0,,{\fscx80\fscy80\t(0,120,\fscx110\fscy110)\t(120,300,\fscx100\fscy100)}{\c&HFFFFFF&}like {\c&HFFFFFF&}to {\c&H00FFFF&}make
+Dialogue: 0,0:00:23.95,0:00:24.25,PopBold,,0,0,0,,{\fscx80\fscy80\t(0,120,\fscx110\fscy110)\t(120,300,\fscx100\fscy100)}{\c&HFFFFFF&}like {\c&HFFFFFF&}to {\c&HFFFFFF&}make {\c&H00FFFF&}money
+Dialogue: 0,0:00:24.25,0:00:24.55,PopBold,,0,0,0,,{\fscx80\fscy80\t(0,120,\fscx110\fscy110)\t(120,300,\fscx100\fscy100)}{\c&H00FFFF&}on
+Dialogue: 0,0:00:24.55,0:00:24.77,PopBold,,0,0,0,,{\fscx80\fscy80\t(0,120,\fscx110\fscy110)\t(120,300,\fscx100\fscy100)}{\c&HFFFFFF&}on {\c&H00FFFF&}the
+Dialogue: 0,0:00:24.77,0:00:25.15,PopBold,,0,0,0,,{\fscx80\fscy80\t(0,120,\fscx110\fscy110)\t(120,300,\fscx100\fscy100)}{\c&HFFFFFF&}on {\c&HFFFFFF&}the {\c&H00FFFF&}internet
+Dialogue: 0,0:00:25.15,0:00:25.53,PopBold,,0,0,0,,{\fscx80\fscy80\t(0,120,\fscx110\fscy110)\t(120,300,\fscx100\fscy100)}{\c&HFFFFFF&}on {\c&HFFFFFF&}the {\c&HFFFFFF&}internet {\c&H00FFFF&}I
+Dialogue: 0,0:00:25.53,0:00:25.67,PopBold,,0,0,0,,{\fscx80\fscy80\t(0,120,\fscx110\fscy110)\t(120,300,\fscx100\fscy100)}{\c&H00FFFF&}kind
+Dialogue: 0,0:00:25.67,0:00:25.87,PopBold,,0,0,0,,{\fscx80\fscy80\t(0,120,\fscx110\fscy110)\t(120,300,\fscx100\fscy100)}{\c&HFFFFFF&}kind {\c&H00FFFF&}of
+Dialogue: 0,0:00:25.87,0:00:26.35,PopBold,,0,0,0,,{\fscx80\fscy80\t(0,120,\fscx110\fscy110)\t(120,300,\fscx100\fscy100)}{\c&HFFFFFF&}kind {\c&HFFFFFF&}of {\c&H00FFFF&}understand
+Dialogue: 0,0:00:26.35,0:00:26.81,PopBold,,0,0,0,,{\fscx80\fscy80\t(0,120,\fscx110\fscy110)\t(120,300,\fscx100\fscy100)}{\c&HFFFFFF&}kind {\c&HFFFFFF&}of {\c&HFFFFFF&}understand {\c&H00FFFF&}what
+Dialogue: 0,0:00:26.81,0:00:26.97,PopBold,,0,0,0,,{\fscx80\fscy80\t(0,120,\fscx110\fscy110)\t(120,300,\fscx100\fscy100)}{\c&H00FFFF&}the
+Dialogue: 0,0:00:26.97,0:00:27.31,PopBold,,0,0,0,,{\fscx80\fscy80\t(0,120,\fscx110\fscy110)\t(120,300,\fscx100\fscy100)}{\c&HFFFFFF&}the {\c&H00FFFF&}HD
+Dialogue: 0,0:00:27.31,0:00:27.77,PopBold,,0,0,0,,{\fscx80\fscy80\t(0,120,\fscx110\fscy110)\t(120,300,\fscx100\fscy100)}{\c&HFFFFFF&}the {\c&HFFFFFF&}HD {\c&H00FFFF&}HD
+Dialogue: 0,0:00:27.77,0:00:28.03,PopBold,,0,0,0,,{\fscx80\fscy80\t(0,120,\fscx110\fscy110)\t(120,300,\fscx100\fscy100)}{\c&HFFFFFF&}the {\c&HFFFFFF&}HD {\c&HFFFFFF&}HD {\c&H00FFFF&}crew
+Dialogue: 0,0:00:28.03,0:00:28.19,PopBold,,0,0,0,,{\fscx80\fscy80\t(0,120,\fscx110\fscy110)\t(120,300,\fscx100\fscy100)}{\c&H00FFFF&}is
+Dialogue: 0,0:00:28.19,0:00:28.51,PopBold,,0,0,0,,{\fscx80\fscy80\t(0,120,\fscx110\fscy110)\t(120,300,\fscx100\fscy100)}{\c&HFFFFFF&}is {\c&H00FFFF&}going
+Dialogue: 0,0:00:28.51,0:00:28.87,PopBold,,0,0,0,,{\fscx80\fscy80\t(0,120,\fscx110\fscy110)\t(120,300,\fscx100\fscy100)}{\c&HFFFFFF&}is {\c&HFFFFFF&}going {\c&H00FFFF&}through
+Dialogue: 0,0:00:28.87,0:00:29.31,PopBold,,0,0,0,,{\fscx80\fscy80\t(0,120,\fscx110\fscy110)\t(120,300,\fscx100\fscy100)}{\c&HFFFFFF&}is {\c&HFFFFFF&}going {\c&HFFFFFF&}through {\c&H00FFFF&}and
+Dialogue: 0,0:00:29.31,0:00:29.59,PopBold,,0,0,0,,{\fscx80\fscy80\t(0,120,\fscx110\fscy110)\t(120,300,\fscx100\fscy100)}{\c&H00FFFF&}they're
+Dialogue: 0,0:00:29.59,0:00:29.81,PopBold,,0,0,0,,{\fscx80\fscy80\t(0,120,\fscx110\fscy110)\t(120,300,\fscx100\fscy100)}{\c&HFFFFFF&}they're {\c&H00FFFF&}on
+Dialogue: 0,0:00:29.81,0:00:30.00,PopBold,,0,0,0,,{\fscx80\fscy80\t(0,120,\fscx110\fscy110)\t(120,300,\fscx100\fscy100)}{\c&HFFFFFF&}they're {\c&HFFFFFF&}on {\c&H00FFFF&}the
