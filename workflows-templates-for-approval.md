@@ -1,0 +1,242 @@
+# Workflows — Templates for Approval
+
+DRAFTS for Git-FED's approval — NOT added to Muse AI Social yet.
+
+---
+
+## 1. The Workflow We Use
+
+**Name:** The Workflow We Use
+
+**Purpose:** Get Muse's code changes into his repo without Muse ever writing to GitHub.
+
+**When to use it:** Any time he wants Muse to change code in one of his public repos.
+
+**Inputs:** The repo name, and what he wants changed.
+
+**Steps:**
+1. Muse clones his public repo locally.
+2. Muse edits the code locally.
+3. Muse hands him the diff.
+4. He PRs it himself.
+
+**Outputs:** A local diff he reviews and PRs himself.
+
+**Rules:**
+- No GitHub writes from Muse at all. Zero writes, ever.
+- Muse clones and edits locally only.
+
+**Status / notes:** Tested Oct 11-12, 2026. This is the standing GitHub rule.
+
+---
+
+## 2. Muse AI Web Developing via Spaces
+
+**Name:** Muse AI Web Developing via Spaces
+
+**Purpose:** Edit his HTML in a space, hand it back as HTML he can take back to where it came from.
+
+**When to use it:** He has an HTML file (his FedPromptly page runs in Google Sites) and wants it edited.
+
+**Inputs:** The HTML file he gives Muse.
+
+**Steps:**
+1. He gives Muse the HTML file.
+2. Muse turns it into a space.
+3. Muse edits it all day long in the space, on his instructions.
+4. Muse hands it back as an HTML file he can take back to where it came from.
+
+**Outputs:** An edited HTML file, ready to go back to Google Sites.
+
+**Rules:**
+- Do not remove or ruin the backends that came with his HTML.
+- Edits must not hinder his dynamic HTML — it ran fine in Google Sites and should run fine after being edited.
+- Do not re-raise backend/server or deployment concerns for this workflow — the job is edit only.
+
+**Status / notes:** Set Nov 17, 2026.
+
+---
+
+## 3. Muse AI Image Ecosystem Workflow
+
+**Name:** Muse AI Image Ecosystem Workflow
+
+**Purpose:** Him seeing who's doing what and when, while images get made.
+
+**When to use it:** Making images through the ecosystem space.
+
+**Inputs:** An image brief, given in chat.
+
+**Steps:**
+1. The brief is given in chat.
+2. The space runs the pipeline — six rooms: Prompt Office, Style Lab, Composition Bay, Render Engine, Detail Forge, Gallery Vault. Agents idle slow, ramp up fast during a run, then settle back.
+3. The image is generated in chat and lands in the gallery.
+4. The painter reads the brief — the brief beats the mood chip in the image.
+
+**Outputs:** The finished image in the gallery, with the run visible (map, dots, room states, terminal log).
+
+**Rules:**
+- Repo: Git-FED/MuseAi-image-ecosystem. Pages site live.
+- The space (fullstack, real generation) is ahead of the static page twin with a canvas painter. Pages is a static face; full server generation lives in the Space.
+
+**Status / notes:**
+- v1.0.0 live Nov 25, 2026 ~19:17 EST. v1.1.0 live Nov 25 ~19:51 EST, 7 named server-side agents.
+- UNRESOLVED — needs Git-FED's call: the full step-by-step pipeline inside the space is not written down on file; only the rooms and the brief-beats-mood rule are recorded.
+
+---
+
+## 4. YouTube Workflow / YouFlow 1
+
+**Name:** YouTube Workflow / YouFlow 1
+
+**Purpose:** Turn one long recording into finished YouTube episodes.
+
+**When to use it:** Every video edit. Long recordings get chopped into episodes; short videos go through Workflow 2 instead.
+
+**Inputs:** His recording, uploaded to Drive.
+
+**Steps (base flow):**
+1. He records.
+2. He uploads the recording to Drive.
+3. Muse removes the silence and puts it back in Drive "100% edited".
+4. Long recordings are chopped into 5-10 minute episodes at natural breaks, one topic per video, never grouped topics.
+5. He uploads to YouTube himself through Drive in File Explorer.
+6. Muse titles in Studio.
+7. He gets the thumbnails.
+
+**Steps (edit order inside each episode, his words, final):**
+1. Opening sound.
+2. The other opening sound that goes with the subscribe.
+3. Series of sounds.
+4. AI summary.
+5. "This video is brought to you by".
+6. Ad. The final video ends silently with the ad.
+
+**Edit flow inside step 3 (Nov 26, with later corrections applied, merged Nov 30):**
+1. Remove silence.
+2. Remove bad words, cut them, replace with SpongeBob Dolphin Censor. Subtitle keeps the word.
+3. Cut out parts where he talks to Muse like a moderator.
+4. Sounds, 2 only: Dolphin for bad words, Bonk only when making fun of himself or someone. No thud, thud is banned.
+5. His subscribe GIF at the start, subsribe-youtube.gif, the one he provided. Never subscribe-animated.gif, that one is banned. Scale 600:-2.
+6. Intro and outro both Fast Whoosh vol 0.4. Correction, Nov 30: the outro Fast Whoosh and the last 5 seconds fade belong at the end of the reaction video, the main content, NOT at the end of the final video. The final video ends silently with the ad, no whoosh over the ad, no fade over the ad.
+7. Bottom pop-up subtitles, bottom center, DejaVu Sans Bold 64, word by word, current word bright yellow, earlier words white, black outline 4, soft shadow 2, no black box, phrases up to 4 words, pop scale 80 percent to 110 percent in 120ms, settle 100 percent by 300ms, MarginV 70.
+8. Live side chat, header y=164, window y=250 to 718, 468 tall, double the old 234, newest bottom y=706, pop-in jumps, never from the bottom, never near subtitles. Transparent background, always. Never reset, panel full from the first frame, pace about one message every 1.5 to 2.5 seconds, new chats pop in at the bottom and scroll up, panel about 20 percent of the frame, video about 80 percent.
+9. Audio fades lower over last 5 seconds, of the reaction video, per the correction above.
+10. Loud TTS card, "This video is brought to you by", then ad at end. He provides a new ad daily.
+11. Upload back to Drive, in a new folder for every batch, 1 topic per video. Episodes 5 to 10 minutes, one topic each, cut at natural breaks.
+
+**Outputs:** Finished episodes in Drive "100% edited", in a new folder for every batch, with the full sound timeline reported in chat for each video.
+
+**Rules:**
+- Sounds in this flow, 2 only: Dolphin (bad words) and Bonk (making fun only, max 4 per video). No thud, thud is banned.
+- Sound rules: no two sounds near each other, minimum 20 seconds between any two, never stacked, zero overlaps ever.
+- Banned, never use: Vine Boom, record scratch, thud, bruh, man what, Pokemon sounds, YouTube Popular Pack. Only sounds he gave me.
+- Silence out first. Bad words cut and replaced with the dolphin, subtitle keeps the word. Sneezes, sniffles, nose noises out. Not coughs, not throat clearing. Moderator talk cut. Bottom pop-up subtitles on everything. His voice never gets effects, optimization only.
+- AI summary card is 12.75s with a TTS voice reading the summary.
+- Ad is Muse AI Social, 10 seconds. He provides a new ad daily. Template Vault is retired.
+- Approval: edit list first, he approves before any build. No approval, no video.
+- Finished videos go in Drive "100% edited" only, in a new folder for every batch, never attached in chat. Originals are never touched.
+
+**Workflow 2 (Shorts):** Portrait 1080x1920, under 3 minutes. Silence out, bad words cut, no sound effects, no voice effects. Summary card and ad on every one, as long as it still fits under 3 minutes. They go in "shorts 100%".
+
+**Status / notes:**
+- UNRESOLVED — needs Git-FED's call: live chat (Bot Chat) placement in the order. He said it does NOT go at the end and does NOT run over the whole video — it goes in the exact order of creation, and he has not told me where yet. The coordinates are set (header y=164, window y=250-718), the order position is not.
+- YouFlow 1 set Nov 26, 2026, revised Nov 30, 2026. Edit flow inside step 3 merged Nov 30, 2026.
+- Library sounds from Nov 28 (Got EEM, Goat Scream, FAHHH, Disgusting, You What, Weirdo, Subscribe Chime) stay in ~/workspace/video-editor/sfx-his-only/ but are not in this flow per the Nov 30 merge, which says 2 sounds only.
+
+---
+
+## 5. Video Workflow Revised
+
+**Name:** Video Workflow Revised
+
+**Purpose:** Run a video job fast with no dead time — so the 6-hour Nov 29 run never happens again.
+
+**When to use it:** Any multi-episode video job from a long recording.
+
+**Inputs:** His recording, uploaded to Drive. His upload IS the order — no edit list to approve, no stopping between steps.
+
+**Steps:**
+1. Download the recording from Drive. Byte-exact check. Drive original untouched.
+2. Strip the silence (chunked strip, resumable). Write out the words (transcription). Split into episodes by topic, one topic each, 5-10 minutes, with summaries.
+3. Copy the job scripts into the new dated dir: `build_episode.py`, `verify_episode.py`, `upload_episode.py`. Create a NEW Drive folder for this batch and point the upload script at it. Never reuse an old folder, and never upload into a folder that is trashed. Check the folder is live before the first upload.
+4. Run the queue: `bash workflow/queue_run.sh <date>`. It runs build, check, upload per episode. Each episode goes in Drive the moment it passes. Never wait for all of them.
+5. The watchdog and the 30-minute report run on their own from here.
+6. When all episodes are in Drive, write the receipt (`output/<date>/RECEIPT.md`) and report in chat with the episode list and the full sound timeline for each video.
+7. The workflow ends with creating the new folder: the job is not done until a NEW folder exists for the batch with every episode confirmed inside it.
+
+**Outputs:** All episodes in a new Drive folder, receipt file, chat report with episode list and sound timelines.
+
+**Rules:**
+- 3-hour limit: from the moment he says go to everything in Drive.
+- Progress report every 30 minutes in the video tab while work is running: how many made, how many passed the sound check, how many in Drive, what is stuck. Cron `video-work-progress-30m`.
+- Save a copy of every finished video as I go. Delete the copy only when that video is finished and confirmed in Drive.
+- 5 workers per job, each with their own episodes. No single coordinator holding the whole job.
+- Watchdog every 30 minutes (cron `video-build-watchdog-30m`): saves checkpoint copies of finished-but-unuploaded episodes, and restarts the build if the queue is not running and work is unfinished. The queue is lock-guarded, max 3 at a time.
+- If anything is stuck more than 10 minutes, kill it and switch methods instead of sitting on it. Never sit silent.
+- A missing dolphin is a safety fail: never upload an episode with a missing dolphin. Never lower a bar to force a pass.
+- Never decode a full-length file into /tmp (512MB tmpfs). Never run more than 3 heavy sound checks at once.
+
+**Status / notes:** Set Nov 30, 2026 ~07:01 EST. Full doc: `~/workspace/video-editor/workflow/WORKFLOW.md`. Scripts: `workflow/queue_run.sh`, `workflow/watchdog.sh`.
+
+---
+
+## 6. Archive-Space Workflow
+
+**Name:** Archive-Space Workflow
+
+**Purpose:** When a space is done, store it in a GitHub repo, then delete the space.
+
+**When to use it:** Archiving a finished space.
+
+**Inputs:** The space slug, and the target repo (his call, or the project's own repo).
+
+**Steps:**
+1. Export the space (`artifact.export` on the space slug). One self-contained HTML file with assets inlined. Record its byte size and SHA-256.
+2. Pick the target repo. Check it exists and get its main head SHA with the GitHub connector. Check the target paths are not already in the repo.
+3. Split the file into 900,000-byte parts (`split -b 900000 -d`), because a single 7.5 MB push fails HTTP 413. Check the concatenated parts match the original SHA-256. Push each part with the GitHub connector snapshot push, one commit each, in order part00, part01, and so on. Record each commit SHA.
+4. Push `SPACE-EXPORT-README.md` at the repo root with the reassembly command and the full SHA-256.
+5. Verify before deleting anything: download every part back from `raw.githubusercontent.com`, concatenate, check the SHA-256 matches the original exactly. If it does not, stop, do not delete.
+6. Delete the space (`artifact.delete`, kind `web_static`). It is permanent.
+7. Delete the local copies: the exported HTML, the split parts, the note dir, and any verify downloads. Keep only the sync record / this workflow doc.
+8. Do NOT overwrite the repo's existing site (its index.html, pages/, assets/) unless he explicitly says replace it. Store the space as new files.
+
+**Outputs:** The space archived in the repo as numbered parts plus the README, space deleted, local copies deleted.
+
+**Rules:**
+- 10-minute max wait on any task, then check status, kill the stuck task, switch route, retry another way, or tell him. Never wait silently for an hour.
+- No questions when he says just do it. Do the push, verify, delete, report done.
+- GitHub is zero writes normally; an archive order from him in the moment is the explicit override for that one archive.
+
+**Status / notes:** Full doc: `~/workspace/archive-workflow/ARCHIVE-SPACE-WORKFLOW.md`. First proven use: Muse AI Manga space v13, Nov 28, 2026 ~18:54 EST, into Git-FED/MuseAi-Manga-Reader, 9 parts, SHA-256 0496309025fe5e4e9d0afc91b39e71925c0a0254c4f05e9149e3ec1cf5502f00.
+
+---
+
+## 7. Project Workflow (Project Levels)
+
+**Name:** Project Workflow (Project Levels)
+
+**Purpose:** Match how a project is built to how serious and how long-lived it is.
+
+**When to use it:** Starting any new project — pick the level first, then build at that level.
+
+**Inputs:** The idea, and how serious and long-lived it is.
+
+**Steps (the 7-level ladder, pick ONE level):**
+1. **.md file** — quick side idea, not serious whatsoever, just a note.
+2. **HTML** — quick project you want to see, for reference only.
+3. **Space with NO back end** — live and shared, no saving, login, or data, just a space.
+4. **Space with the back end** — saves data or does real work in the background, no repository yet, no apps.
+5. **Space with a back end AND a repository, but NO applications** — the real project level: back-ended space plus back-ended HTML copy plus repository.
+6. **Space with a back end, with a repository, WITH applications** — the long-term level: everything in 5 plus an APK, a desktop app, and anything else.
+7. **All the above** — everything from 1-6 together.
+
+**Outputs:** The project built at the level picked — a note, an HTML file, a space, a back-ended space, a repo, apps, or all of it.
+
+**Rules:**
+- Match the level to how serious and how long-lived it is.
+- Do not jump a level up unless it needs what that level adds.
+- He only wants a back-ended space for serious projects.
+- Images: NotebookLM is where he gets most of his images from.
+
+**Status / notes:** Set Nov 30, 2026.
