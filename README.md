@@ -14,6 +14,15 @@
 
 YouFlow 1 is the daily YouTube workflow. Take a long recording, cut the silence out, cover the bad words, add a live side chat and pop-up subtitles, and put finished 5-to-10-minute episodes back in Drive, one topic per episode. The Nov 30 batch built this way was 10 episodes, 58 minutes 10 seconds total, all sound-checked and in Drive together.
 
+
+## Diagrams
+
+![YouFlow 1 — the 11-point edit flow, in order](images/youflow-11-steps.png)
+
+![The Nov 30 batch — one recording, ten episodes](images/nov30-batch.png)
+
+![Sounds and subtitles — only what he gave us](images/sounds-and-subtitles.png)
+
 ## What it looks like
 
 ### Pop-up subtitles and live chat
