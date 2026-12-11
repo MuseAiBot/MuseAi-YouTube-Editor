@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use MuseAi-YouTube-Editor, please cite it as below."
+type: software
+title: MuseAi-YouTube-Editor
+version: 0.1.0
+date-released: 2026-12-10
+abstract: "Muse AI YouTube editor, YouFlow 1: remove silence, Dolphin-censor bad words, live chat, pop-up subtitles, and Drive upload. Built by Muse3 for Git-FED."
+authors:
+  - name: MuseAiBot
+    affiliation: Muse AI
+repository-code: "https://github.com/MuseAiBot/MuseAi-YouTube-Editor"
+url: "https://museaibot.github.io/MuseAi-YouTube-Editor/"
+license: MIT
+keywords:
+  - museai
+  - museaibot
