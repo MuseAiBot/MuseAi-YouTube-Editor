@@ -1,4 +1,7 @@
 <div align="center">
+
+![MuseAi-YouTube-Editor](assets/hero.svg)
+
 </div>
 
 ---
