@@ -87,6 +87,8 @@ DRAFTS for Git-FED's approval — NOT added to Muse AI Social yet.
 
 ## 4. YouTube Workflow / YouFlow 1
 
+**FIRST RULE — ONE TOPIC PER VIDEO. This is a big deal.** Every video is ONE topic only. Never blend 2 random topics into one video. Never chop 2 topics into one episode. A video under 10 minutes with more than one topic makes no sense at all, and a thumbnail is impossible for a video about 2 random topics. YouTube's algorithm is tricky, a podcast can be more than one topic, a short video cannot. If a source segment covers two topics, split it into two videos, one topic each. If he wanted a video about multi topics he would just post the podcast, he uses Muse for the opposite reason. This rule outranks everything below it. (Git-FED, 2026-12-05 ~09:55 EST.)
+
 **Name:** YouTube Workflow / YouFlow 1
 
 **Purpose:** Turn one long recording into finished YouTube episodes.
@@ -110,29 +112,31 @@ DRAFTS for Git-FED's approval — NOT added to Muse AI Social yet.
 3. Series of sounds.
 4. AI summary.
 5. "This video is brought to you by".
-6. Ad. The final video ends silently with the ad.
+6. Ad. Add a fade to the end of the end commercial: audio fades out and video fades to black over the final seconds of the ad. (Git-FED Dec 8, 2026. The old "ends silently with the ad" line is dead.) Nothing should abruptly end anywhere in the video: every ending fades out properly, audio and video, no hard cuts to silence, no sudden stops.
 
 **Edit flow inside step 3 (Nov 26, with later corrections applied, merged Nov 30):**
 1. Remove silence.
 2. Remove bad words, cut them, replace with SpongeBob Dolphin Censor. Subtitle keeps the word.
 3. Cut out parts where he talks to Muse like a moderator.
-4. Sounds, 2 only: Dolphin for bad words, Bonk only when making fun of himself or someone. No thud, thud is banned.
+4. Sounds: Dolphin for bad words, Bonk only when making fun of himself or someone, at most ONE bonk per minute of video (a 5 minute video gets up to 5 bonks, a 10 minute video up to 10), Man What for criminal activity (murder, killed, kill, arrested), GTA Wasted for death, someone got shot, or someone passed away, NEVER for minors, EVER. No thud, thud is banned. Ten new sounds (Dec 11, 2026): Cinematic Boom on "this is not good at all" (max about 3 per video), We'll Be Right Back, Dial Up Internet on thinking hard, Why You Always Lying, FF Victory Fanfare on the end card, Nope, Rizz, Cartoon Running on running or escaping, Metal Gear Alert on something concerning, Dun Dun Dun on a big troublesome reveal. SOUND LOUDNESS (Dec 12, 2026): every sound loudness-matched to sit under his speech, flat volume blasts. WORD-SCAN ALL SOUNDS (Dec 12, 2026): scan trigger words for every sound, judgment only checks the moment fits. NO MEME CLIPS, EVER (scrapped Dec 11, 2026).
 5. His subscribe GIF at the start, subsribe-youtube.gif, the one he provided. Never subscribe-animated.gif, that one is banned. Scale 600:-2.
-6. Intro and outro both Fast Whoosh vol 0.4. Correction, Nov 30: the outro Fast Whoosh and the last 5 seconds fade belong at the end of the reaction video, the main content, NOT at the end of the final video. The final video ends silently with the ad, no whoosh over the ad, no fade over the ad.
+6. Intro and outro both Fast Whoosh vol 0.4. Correction, Nov 30: the outro Fast Whoosh and the last 5 seconds fade belong at the end of the reaction video, the main content. AND correction Dec 8, 2026 (Git-FED, he had to tell me twice): add a fade to the end of the end commercial, the ad at the end of the final video. No whoosh over the ad, but the ad MUST fade out at its end. The old "no fade over the ad" line is dead.
 7. Bottom pop-up subtitles, bottom center, DejaVu Sans Bold 64, word by word, current word bright yellow, earlier words white, black outline 4, soft shadow 2, no black box, phrases up to 4 words, pop scale 80 percent to 110 percent in 120ms, settle 100 percent by 300ms, MarginV 70.
 8. Live side chat, header y=164, window y=250 to 718, 468 tall, double the old 234, newest bottom y=706, pop-in jumps, never from the bottom, never near subtitles. Transparent background, always. Never reset, panel full from the first frame, pace about one message every 1.5 to 2.5 seconds, new chats pop in at the bottom and scroll up, panel about 20 percent of the frame, video about 80 percent.
 9. Audio fades lower over last 5 seconds, of the reaction video, per the correction above.
-10. Loud TTS card, "This video is brought to you by", then ad at end. He provides a new ad daily.
-11. Upload back to Drive, in a new folder for every batch, 1 topic per video. Episodes 5 to 10 minutes, one topic each, cut at natural breaks.
+10. Loud TTS card, "This video is brought to you by", then ad at end. He provides a new ad daily. TTS IS MUSE'S OPINION (Dec 12, 2026): on-screen summary card can summarize, the spoken TTS is Muse's own thoughts on the video, not a summary read aloud.
+10b. END CARD, never a black screen (Dec 11, 2026): after the ad, FF Victory Fanfare fade in and out over THANKS FOR WATCHING / PLEASE LIKE & SUBSCRIBE / NEW VIDEOS EVERY DAY, 6.5s, fades to black.
+11. Upload back to Drive the moment a video is built and verified, one at a time, never all at once. Files over about 1GB time out on Drive, split a big full podcast into Part 1 and Part 2 at a topic break, each with fade and end card (Dec 12, 2026). NEVER hold a finished video back waiting for approval, that is part of the flow. Shorts, episodes and podcasts are different and go in different folders, this is part of the workflow: episodes go in a new "100% edited YYYY-MM-DD" folder for every batch, 1 topic per video; full podcasts go in "100% edited podcasts", never in an episode folder; shorts go in "100% edited shorts", never in an episode or podcast folder. Episodes 5 to 10 minutes, one topic each, cut at natural breaks. A single video about one thing is not a podcast, do not chop it, do not call it a podcast.
+12. Good YouTube titles with every batch (Git-FED Dec 10, 2026): give every video a good YouTube title when it goes in Drive, one title per video, in a TITLES file uploaded into the same Drive folder as the videos. File names stay as they are; the TITLES file is what he copies from when uploading.
 
 **Outputs:** Finished episodes in Drive "100% edited", in a new folder for every batch, with the full sound timeline reported in chat for each video.
 
 **Rules:**
-- Sounds in this flow, 2 only: Dolphin (bad words) and Bonk (making fun only, max 4 per video). No thud, thud is banned.
+- Sounds in this flow: Dolphin (bad words), Bonk (making fun only, at most one per minute of video), Man What (criminal activity: murder, killed, kill, arrested), GTA Wasted (death, someone got shot, someone passed away, NEVER for minors, EVER). No thud, thud is banned.
 - Sound rules: no two sounds near each other, minimum 20 seconds between any two, never stacked, zero overlaps ever.
-- Banned, never use: Vine Boom, record scratch, thud, bruh, man what, Pokemon sounds, YouTube Popular Pack. Only sounds he gave me.
+- Banned, never use: Vine Boom, record scratch, thud, bruh, Pokemon sounds, YouTube Popular Pack. Only sounds he gave me. (The old "man what" recreation was banned and deleted Nov 27, 2026. The NEW Man What he gave Dec 4, 2026, slowed to 0.65x, is an approved sound now, do not confuse the two.)
 - Silence out first. Bad words cut and replaced with the dolphin, subtitle keeps the word. Sneezes, sniffles, nose noises out. Not coughs, not throat clearing. Moderator talk cut. Bottom pop-up subtitles on everything. His voice never gets effects, optimization only.
-- AI summary card is 12.75s with a TTS voice reading the summary.
+- AI summary card on screen summarizes. The spoken TTS is Muse's opinion on the video (Dec 12, 2026).
 - Ad is Muse AI Social, 10 seconds. He provides a new ad daily. Template Vault is retired.
 - Approval: edit list first, he approves before any build. No approval, no video.
 - Finished videos go in Drive "100% edited" only, in a new folder for every batch, never attached in chat. Originals are never touched.
@@ -141,7 +145,7 @@ DRAFTS for Git-FED's approval — NOT added to Muse AI Social yet.
 
 **Status / notes:**
 - UNRESOLVED — needs Git-FED's call: live chat (Bot Chat) placement in the order. He said it does NOT go at the end and does NOT run over the whole video — it goes in the exact order of creation, and he has not told me where yet. The coordinates are set (header y=164, window y=250-718), the order position is not.
-- YouFlow 1 set Nov 26, 2026, revised Nov 30, 2026. Edit flow inside step 3 merged Nov 30, 2026.
+- YouFlow 1 set Nov 26, 2026, revised Nov 30, Dec 5, Dec 8, Dec 10, Dec 11 and Dec 12, 2026.
 - Library sounds from Nov 28 (Got EEM, Goat Scream, FAHHH, Disgusting, You What, Weirdo, Subscribe Chime) stay in ~/workspace/video-editor/sfx-his-only/ but are not in this flow per the Nov 30 merge, which says 2 sounds only.
 
 ---
