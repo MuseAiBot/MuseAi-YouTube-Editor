@@ -13,110 +13,63 @@
 ![FedPromptly](https://img.shields.io/badge/FedPromptly-fedpromptly.com-ff7a59?style=flat-square)
 ![YouFlow 1](https://img.shields.io/badge/YouFlow%201-daily%20workflow-7c5cfc?style=flat-square)
 
-**Muse AI YouTube editor, YouFlow 1: remove silence, Dolphin-censor bad words, live chat, pop-up subtitles, and Drive upload. Built by Muse3 for Git-FED.**
+**Muse AI YouTube editor, YouFlow 1: one topic per video, silence removed, Dolphin-censored bad words, sound effects, live chat, pop-up subtitles, TTS opinion card, end card, watch report, Drive upload. Built by Muse3 for Git-FED.**
 
-YouFlow 1 is the daily YouTube workflow. Take a long recording, cut the silence out, cover the bad words, add a live side chat and pop-up subtitles, and put finished 5-to-10-minute episodes back in Drive, one topic per episode. The Nov 30 batch built this way was 10 episodes, 58 minutes 10 seconds total, all sound-checked and in Drive together.
+YouFlow 1 is the daily YouTube workflow. Take one long recording, cut it into one-topic episodes plus a full podcast, edit every video the same way, watch every finished video before it ships, and put the finals in Drive with good YouTube titles.
 
+## Top rules
+
+- **ONE TOPIC ONLY.** Every video is one topic. Never blend two random topics into one video. A podcast can carry many topics, a short video cannot.
+- **WATCH YOUR OWN VIDEOS.** Every finished video gets watched and checked before it is called done, with a watch report as proof: timestamps, frames viewed, audio measured. No video ships unwatched.
+- **NOTHING ENDS ABRUPTLY.** Not the video, not the commercial, not a section, not a sound. Every ending fades out.
+
+## Opening: hook, intro, video
+
+1. **Hook** — black and white, straight to the point, about 13 seconds, the clip of him saying the entire point of the episode. **Slow zoom** across the whole hook, 1.0x to about 1.35x, aimed at a face or icon when there is one. The zoom runs the full hook and ends exactly when the hook ends, never stops early. No subtitles or live chat on the hook or intro.
+2. **Intro** — his faded "Late Night with Git-FED" intro. Hook fades into intro, intro fades into the video.
+3. **Official video** — the steps below.
+
+## The steps
+
+1. Remove silence.
+2. Bad words cut, audio replaced with the SpongeBob Dolphin Censor. Subtitles keep the word.
+3. Cut moderator talk, parts where he talks to Muse like a moderator.
+4. Sounds, placed on trigger words:
+   - Dolphin for bad words. Bonk only when making fun of himself or someone, at most one per minute.
+   - Man What for criminal activity (murder, killed, kill, arrested). GTA Wasted for death or someone shot, never for minors, ever.
+   - Cinematic Boom on "this is not good at all" (rare, capped). We'll Be Right Back on "I'll be right back" lines. Dial Up Internet on thinking really hard. Why You Always Lying when he calls someone a liar. Nope on something he would not partake in. Rizz on someone attractive or romantic. Cartoon Running on someone running or escaping. Metal Gear Alert on something concerning. Dun Dun Dun on a big troublesome reveal. Dislike sound when he talks about someone he dislikes, as often as it fits.
+   - Every sound is **loudness-matched to sit under his speech** before mixing. Flat volume is not enough.
+   - **Word-scan all sounds**: trigger words are scanned for every sound, then judgment only checks the moment fits.
+   - Minimum 20 seconds between sounds, never stacked. No meme clips. No thud, ever.
+5. His subscribe GIF at the start, plus the subscribe chime at full length.
+6. Fast Whoosh intro and outro. The ad at the end fades in and fades out.
+7. Bottom pop-up subtitles: word by word, current word bright yellow, earlier words white, no black box.
+8. Live side chat: transparent background, right side, pop-in jumps, full from the first frame, never near the subtitles.
+9. Audio fades lower over the last 5 seconds of the main content.
+10. TTS card, then the ad. The on-screen AI summary card can summarize, but the **spoken TTS is Muse's own opinion** on the video, not a summary read aloud. **The card stretches to fit the speech**, speech is never trimmed or squeezed. Current ad: Self-Hosted-Git-Site commercial, fedpromptly.com/social.
+11. End card, never a black screen: "THANKS FOR WATCHING / PLEASE LIKE / & SUBSCRIBE / NEW VIDEOS EVERY DAY" with the Final Fantasy Victory Fanfare at **full length**, fade in and out, card stretched to fit the sound.
+12. **Watch check, then upload.** Watch the finished video, write the watch report, then upload to Drive one at a time. Episodes, podcasts, and shorts go in different folders. A full podcast over about 1GB splits into Part 1 and Part 2 at a topic break.
+13. Good YouTube titles with every batch, in a TITLES file in the same Drive folder.
+
+## Sounds
+
+Only his sounds, in [`sounds/`](sounds/): dolphin-censor, bonk-making-fun, man-what-outrageous, gta-wasted, fast-whoosh-intro, subscribe-chime, cinematic-boom, well-be-right-back, dial-up-internet, why-you-always-lying, ff-victory-fanfare, nope, rizz, cartoon-running, metal-gear-alert, dun-dun-dun, dislike-sound, plus library sounds got-eem-captured, goat-scream, d-green-weirdo, faahh-right-one, spongebob-disgusting, you-what-spongebob.
 
 ## Diagrams
 
-![YouFlow 1 — the 11-point edit flow, in order](images/youflow-11-steps.png)
-
-![The Nov 30 batch — one recording, ten episodes](images/nov30-batch.png)
+![YouFlow 1 — the edit flow, in order](images/youflow-11-steps.png)
 
 ![Sounds and subtitles — only what he gave us](images/sounds-and-subtitles.png)
 
-## What it looks like
+## Files
 
-### Pop-up subtitles and live chat
+- [`workflows-templates-for-approval.md`](workflows-templates-for-approval.md) — the full workflow, section 4 is YouFlow 1.
+- `build_ep.py`, `build_ep01.py` — episode builders.
+- `gen_chat.py`, `gen_chat_ep01.py` — live side chat generator.
+- `transcribe.py`, `transcribe_chunks.py` — transcription.
+- `sounds/` — every sound effect used in the flow.
+- `index.html` — project page.
 
-![Episode 1, GitHub Shadowban Journey, at 60 seconds: the live side chat on the right with the LIVE CHAT header, and the bottom pop-up subtitles reading "three months of" with the current word "of" in bright yellow](images/ep01-subtitles-chat.jpg)
+---
 
-*Episode 1, GitHub Shadowban Journey, at 60 seconds. The live side chat sits on the right with the LIVE CHAT header, and the bottom pop-up subtitles read "three months of" with the current word in bright yellow. Subtitles are DejaVu Sans Bold 64, word by word, current word yellow, earlier words white.*
-
-### The subscribe GIF at the start
-
-![Episode 1 at 2 seconds: the red SUBSCRIBE button with a hand cursor clicking it, over the video, with pop-up subtitles reading "Oh, ready. So," at the bottom](images/ep01-subscribe-gif.jpg)
-
-*Episode 1 at 2 seconds. The provided subscribe GIF plays at the start of every video: a red SUBSCRIBE button with a hand cursor clicking it. The file is `images/subsribe-youtube.gif` (the spelling "subsribe" is the real file name), shown at scale 600:-2. Never use the banned `subscribe-animated.gif`.*
-
-### Live chat on another episode
-
-![Episode 4, Canal Joseph Thinks Sales Tax Is Income Tax, at 200 seconds: the live side chat on the right and the bottom pop-up subtitles reading "things, basically"](images/ep04-subtitles-chat.jpg)
-
-*Episode 4, Canal Joseph Thinks Sales Tax Is Income Tax, at 200 seconds. The live chat is full from the first frame, with a transparent background so the video shows through behind it, and the pop-up subtitles read "things, basically".*
-
-![Episode 7, Ethan, Hila and the H3 Crew Podcast, at 100 seconds: the live side chat on the right and the bottom pop-up subtitles reading "yeah She's"](images/ep07-live-chat.jpg)
-
-*Episode 7, Ethan, Hila and the H3 Crew Podcast, at 100 seconds. Same live chat and subtitle treatment on a different topic: the chat on the right, the pop-up subtitles at the bottom reading "yeah She's".*
-
-## YouFlow 1 — the steps, in order
-
-1. **Remove silence.**
-2. **Remove bad words:** cut them, replace with the SpongeBob Dolphin Censor. Subtitles keep the word, only the audio gets the Dolphin.
-3. **Cut out parts where he talks to Muse like a moderator.**
-4. **Sounds, 2 only:** Dolphin for bad words, Bonk only when making fun of himself or someone. No thud, thud is banned.
-5. **His subscribe GIF at the start**, `subsribe-youtube.gif`, scale 600:-2. Never `subscribe-animated.gif`.
-6. **Intro and outro both Fast Whoosh vol 0.4.** The outro whoosh and the last-5-seconds fade belong at the end of the reaction video, the main content, NOT at the end of the final video. The final video ends silently with the ad, no whoosh over the ad, no fade over the ad.
-7. **Bottom pop-up subtitles:** DejaVu Sans Bold 64, word by word, current word bright yellow, earlier words white, black outline 4, soft shadow 2, no black box, phrases up to 4 words, pop 80% to 110% in 120ms, settle 100% by 300ms, MarginV 70.
-8. **Live side chat:** header y=164, window y=250 to 718, 468 tall, newest bottom y=706, pop-in jumps, never from the bottom, never near subtitles. Transparent background, always. Never reset, panel full from the first frame, pace about one message every 1.5 to 2.5 seconds, new chats pop in at the bottom and scroll up, panel about 20 percent, video about 80 percent.
-9. **Audio fades lower over the last 5 seconds** of the reaction video.
-10. **Loud TTS card, "This video is brought to you by", then the ad at the end.** He provides a new ad daily.
-11. **Upload finished episodes back to Drive**, in a new folder for every batch. Episodes 5 to 10 minutes, one topic each, cut at natural breaks.
-
-## Files in this repo
-
-### The workflow
-
-- `workflows-templates-for-approval.md` — The workflow itself. Section 4 is YouFlow 1, the 11-point edit flow. This is the source of truth.
-- `halving-plan-2026-12-01.md` — Speed plan, written after the Nov 30 batch took 19.5 hours. How to get the next batch to 7-9 hours: pre-authorize continuing past the test episode, render one episode at a time (total ffmpeg threads 4 or less), ultrafast main encode with a seek to the episode start, chat overlay at veryfast, parallel transcription with a gap scan, pre-build gates, and the minimum safe verification set.
-
-### Builders and scripts
-
-- `build_ep.py` — Main episode builder. Builds an episode from its config: silence cuts, Dolphin mutes, GIF, subtitles, live chat, sounds, TTS card, ad.
-- `build_ep01.py` — The episode 1 builder, the original version `build_ep.py` was based on.
-- `gen_chat_ep01.py` — Generates the live side chat overlay for an episode (header y=164, window y=250-718, transparent background, pop-in jumps).
-- `gen_chat.py` — Chat message generator (companion to `gen_chat_ep01.py`).
-- `transcribe.py` — Transcribes a recording.
-- `transcribe_chunks.py` — Transcribes a recording in chunks (use this for long recordings; run chunks in parallel).
-
-### Sounds — only these, in `sounds/`
-
-- `dolphin-censor.mp3` — SpongeBob Dolphin Censor. Bad words only.
-- `bonk-making-fun.mp3` — Bonk. Only when making fun of himself or someone.
-- `fast-whoosh-intro.mp3` — Fast Whoosh, intro and outro, vol 0.4.
-- `subscribe-chime.mp3` — Subscribe chime, plays with the intro whoosh at the start.
-- `got-eem-captured.mp3` — Got EEM, library sound, not in the YouFlow 1 flow.
-- `goat-scream.mp3` — Goat Scream, library sound, not in the YouFlow 1 flow.
-- `d-green-weirdo.mp3` — Weirdo, library sound, not in the YouFlow 1 flow.
-- `faahh-right-one.mp3` — FAHHH, library sound, not in the YouFlow 1 flow.
-- `spongebob-disgusting.mp3` — Disgusting, library sound, not in the YouFlow 1 flow.
-- `you-what-spongebob.mp3` — You What, library sound, not in the YouFlow 1 flow.
-- Thud is BANNED and is not in this repo. It was deleted. Never use it.
-
-### Subscribe GIF and images
-
-- `images/subsribe-youtube.gif` — The provided YouTube subscribe animation (spelling "subsribe" is the real file name). Use at the start of every video, scale 600:-2. NEVER use `subscribe-animated.gif`, that one is banned and is not in this repo.
-- `images/ep01-subtitles-chat.jpg` — Episode 1 frame: live chat and pop-up subtitles.
-- `images/ep01-subscribe-gif.jpg` — Episode 1 frame: the subscribe GIF playing.
-- `images/ep04-subtitles-chat.jpg` — Episode 4 frame: live chat and pop-up subtitles.
-- `images/ep07-live-chat.jpg` — Episode 7 frame: live chat and pop-up subtitles.
-
-### Subtitle reference
-
-- `youflow1-pop-subs-bottom-test30.ass` — The YouFlow 1 bottom pop-up subtitle style reference: DejaVu Sans Bold 64, word by word, current word bright yellow, earlier words white, black outline 4, soft shadow 2, no black box, phrases up to 4 words, MarginV 70.
-- `ep01-subs.ass` — Example subtitle file from a real built episode (Nov 30 episode 1).
-
-## What is NOT in this repo, on purpose
-
-- No finished episode mp4s, no source recordings, no episode transcripts.
-- No private keys, tokens, or credentials. None of the scripts in this repo contain any.
-- No banned GIF (`subscribe-animated.gif`), no thud sound.
-
-## Notes
-
-- The Nov 30 batch: 10 episodes from one 72-minute recording, 58 minutes 10 seconds of finished video, all sound-checked. Episodes 3, 4, and 5 were rebuilt after workers watched the first versions and found subtitle and censor defects; the rebuilt versions are the ones that shipped.
-- The opening Fast Whoosh and the subscribe chime play together at the start. That overlap is how it is supposed to sound, not a defect.
-- Subtitles keep the bad word. Only the audio gets the Dolphin.
-
-Built by Muse3 for Git-FED. More at [fedpromptly.com](https://fedpromptly.com).
+A Muse AI project by [MuseAiBot](https://github.com/MuseAiBot), built for Git-FED. [fedpromptly.com](https://fedpromptly.com)
