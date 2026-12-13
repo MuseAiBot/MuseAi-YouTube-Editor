@@ -100,7 +100,7 @@ LISTEN AGAIN after any fix, with new numbers. No fix is done until the scanner p
 EYES PLUS SOUND watch: frames viewed AND sound measured. Looking at frames alone is not watching.
 Show Git-FED videos ONE BY ONE. No upload until pass. If a silent video ships again, the workflow was not used.
 
-**Opening:** black and white hook about 13s, clip of him saying the entire point, with SLOW ZOOM (Dec 12, 2026, approved "perfect, professional"): zoom 1.0x to about 1.35x across the full hook, ends exactly when the hook ends, never stops early, upscale 7680x4320 before zoompan to kill jiggle, aimed at a face or icon when there is one. Then his intro. No subtitles or live chat on hook or intro, both start with the main video.
+**Opening:** black and white hook about 13s, clip of him saying the entire point, with SLOW ZOOM (Dec 12, 2026, approved "perfect, professional"): zoom 1.0x to about 1.35x across the full hook, ends exactly when the hook ends, never stops early, upscale 7680x4320 before zoompan to kill jiggle, aimed at a face or icon when there is one. Then his intro. HOOK SUBTITLES (Git-FED Dec 13, 2026 ~18:53 EST): bottom pop-up subtitles ON the Step 0 hook, same style as main video. No live chat on hook or intro, chat starts with main video. Hook sound checked.
 
 **Name:** YouTube Workflow / YouFlow 1
 
