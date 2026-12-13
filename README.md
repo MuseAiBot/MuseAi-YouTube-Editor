@@ -1,75 +1,98 @@
-<div align="center">
-
-![MuseAi-YouTube-Editor](assets/hero.svg)
-
-</div>
-
----
-
 # Muse AI YouTube Editor — YouFlow 1
 
-![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
-![museai](https://img.shields.io/badge/museai-7c5cfc?style=flat-square)
-![FedPromptly](https://img.shields.io/badge/FedPromptly-fedpromptly.com-ff7a59?style=flat-square)
-![YouFlow 1](https://img.shields.io/badge/YouFlow%201-daily%20workflow-7c5cfc?style=flat-square)
+## ONE TOPIC ONLY — THIS IS A BIG DEAL
+Every video is ONE topic only. Never blend 2 random topics into one video. Never chop 2 topics into one episode. A video under 10 minutes with more than one topic makes no sense at all. YouTube's algorithm is tricky, a podcast can be more than one topic, a short video cannot. If a source segment covers two topics, split it into two videos, one topic each. This rule sits at the top of YouFlow 1 because it outranks everything below it. (Git-FED, 2026-12-05 ~09:55 EST. Raised because the Dec 4 batch merged topics in several episodes, including episode 10, NPC Videos and Top Muse AI Agent Projects, and the Nov 30 batch merged two topics in episode 8.)
 
-**Muse AI YouTube editor, YouFlow 1: one topic per video, silence removed, Dolphin-censored bad words, sound effects, live chat, pop-up subtitles, TTS opinion card, end card, watch report, Drive upload. Built by Muse3 for Git-FED.**
+Everything needed to run YouTube Workflow 1 (YouFlow 1) from scratch on a new recording.
 
-YouFlow 1 is the daily YouTube workflow. Take one long recording, cut it into one-topic episodes plus a full podcast, edit every video the same way, watch every finished video before it ships, and put the finals in Drive with good YouTube titles.
+## WATCH YOUR OWN VIDEOS — THIS IS A BIG DEAL
+WATCH YOUR OWN VIDEOS, REQUIRED STEP (Git-FED Dec 12, 2026 ~22:47 EST): Muse watches every video it makes and gives Git-FED a report on the issues, so he does not have to waste his time watching. Every finished video is watched before delivery, no exceptions. The report lists every issue found with timestamps: overlap, clipping, cut words, audio problems, fades, pop-up card, avatar, chat and subtitle placement. The report ends with a verdict, acceptable or not acceptable, and what was fixed or still needs fixing. No video is delivered unwatched. No report is skipped. INTRO MUSIC HANDOFF (Git-FED Dec 12, 2026 ~22:49 EST, caught in Dec 12 ep01 test): intro music must end clean before main speech starts. No intro audio tail under his first words. The watch report must check the intro-to-main audio handoff every time. A worker's word is not proof: the main agent checks frames and audio personally before reporting. (Git-FED, 2026-12-12 ~20:21 EST. Dec 12 ep01 shipped with the TTS cut off mid-sentence because nobody watched it first.)
 
-## Top rules
+## MANDATORY SOUND SCAN BEFORE UPLOAD — THIS IS A BIG DEAL
+Every finished video runs `~/workspace/video-editor/sound-scan.py` before upload, no exceptions. The scan checks silence across the whole video and measures audio levels at the hook, intro, main start, middle, end, summary, ad, and end card. The actual level numbers go in the watch report. Any silent stretch over 2 seconds anywhere in the video is a FAIL. A silent beginning is a FAIL. No upload until the video passes the sound scan. Fix the audio, re-render if needed, and re-run the scan until it passes. (Git-FED Dec 13, 2026: video 86dGFmdwVg4 shipped with a silent intro.)
 
-- **ONE TOPIC ONLY.** Every video is one topic. Never blend two random topics into one video. A podcast can carry many topics, a short video cannot.
-- **WATCH YOUR OWN VIDEOS.** Every finished video gets watched and checked before it is called done, with a watch report as proof: timestamps, frames viewed, audio measured. No video ships unwatched.
-- **NOTHING ENDS ABRUPTLY.** Not the video, not the commercial, not a section, not a sound. Every ending fades out.
+## SOUND CHECK LAW — LISTEN, DO NOT JUST LOOK (Git-FED Dec 13, 2026)
+Remove silence. NEVER create silence. Creating silence negates removing silence and means the workflow was not followed.
+LISTEN CHECK: the sound scanner tool (`~/workspace/video-editor/sound-scan.py`) listens to the WHOLE finished video and reports every silent stretch plus sound levels at hook, intro, main, middle, end, summary, ad, and end card. Silent stretch over 2 seconds = FAIL. Numbers go in the report, every time.
+LISTEN AGAIN after any fix, with new numbers. No fix is done until the scanner passes.
+EYES PLUS SOUND watch: frames viewed AND sound measured. Looking at frames alone is not watching.
+Show Git-FED videos ONE BY ONE. No upload until pass. If a silent video ships again, the workflow was not used.
 
-## Opening: hook, intro, video
+## NOTHING SHOULD ABRUPTLY END — THIS IS A BIG DEAL
+Nothing in a video ends abruptly. Not the end of the video, not the end of the commercial, not the end of a section, not the end of a sound. Every ending fades out properly: audio fades out, video fades to black, no hard cuts to silence, no sudden stops. If it can end, it fades. (Git-FED, 2026-12-08 ~20:27 EST. The Dec 4 and Dec 7 batches ended abruptly with no fade at the end of the commercial, he had to tell me twice.)
 
-1. **Hook** — black and white, straight to the point, about 13 seconds, the clip of him saying the entire point of the episode. **Slow zoom** across the whole hook, 1.0x to about 1.35x, aimed at a face or icon when there is one. The zoom runs the full hook and ends exactly when the hook ends, never stops early. No subtitles or live chat on the hook or intro.
-2. **Intro** — his faded "Late Night with Git-FED" intro. Hook fades into intro, intro fades into the video.
-3. **Official video** — the steps below.
+## Files in this folder
 
-## The steps
+### The workflow
+- `workflows-templates-for-approval.md` — The workflow itself. Section 4 is YouFlow 1, the 11-point edit flow. This is the source of truth.
+- `halving-plan-2026-12-01.md` — Speed plan, written after the Nov 30 batch took 19.5 hours. How to get the next batch to 7-9 hours: pre-authorize continuing past the test episode, render one episode at a time (total ffmpeg threads 4 or less), ultrafast main encode with a seek to the episode start, chat overlay at veryfast, parallel transcription with a gap scan, pre-build gates, and the minimum safe verification set.
 
-1. Remove silence.
-2. Bad words cut, audio replaced with the SpongeBob Dolphin Censor. Subtitles keep the word.
-3. Cut moderator talk, parts where he talks to Muse like a moderator.
-4. Sounds, placed on trigger words:
-   - Dolphin for bad words. Bonk only when making fun of himself or someone, at most one per minute.
-   - Man What for criminal activity (murder, killed, kill, arrested). GTA Wasted for death or someone shot, never for minors, ever.
-   - Cinematic Boom on "this is not good at all" (rare, capped). We'll Be Right Back on "I'll be right back" lines. Dial Up Internet on thinking really hard. Why You Always Lying when he calls someone a liar. Nope on something he would not partake in. Rizz on someone attractive or romantic. Cartoon Running on someone running or escaping. Metal Gear Alert on something concerning. Dun Dun Dun on a big troublesome reveal. Dislike sound when he talks about someone he dislikes, as often as it fits.
-   - Every sound is **loudness-matched to sit under his speech** before mixing. Flat volume is not enough.
-   - **Word-scan all sounds**: trigger words are scanned for every sound, then judgment only checks the moment fits.
-   - Minimum 20 seconds between sounds, never stacked. No meme clips. No thud, ever.
-5. His subscribe GIF at the start, plus the subscribe chime at full length.
-6. Fast Whoosh intro and outro. The ad at the end fades in and fades out.
-7. Bottom pop-up subtitles: word by word, current word bright yellow, earlier words white, no black box.
-8. Live side chat: transparent background, right side, pop-in jumps, full from the first frame, never near the subtitles.
-9. Audio fades lower over the last 5 seconds of the main content.
-10. TTS card, then the ad. The on-screen AI summary card can summarize, but the **spoken TTS is Muse's own opinion** on the video, not a summary read aloud. **The card stretches to fit the speech**, speech is never trimmed or squeezed. Current ad: Self-Hosted-Git-Site commercial, fedpromptly.com/social.
-11. End card, never a black screen: "THANKS FOR WATCHING / PLEASE LIKE / & SUBSCRIBE / NEW VIDEOS EVERY DAY" with the Final Fantasy Victory Fanfare at **full length**, fade in and out, card stretched to fit the sound.
-12. **Watch check, then upload.** Watch the finished video, write the watch report, then upload to Drive one at a time. Episodes, podcasts, and shorts go in different folders. A full podcast over about 1GB splits into Part 1 and Part 2 at a topic break.
-13. Good YouTube titles with every batch, in a TITLES file in the same Drive folder.
+### Builders and scripts (in `~/workspace/video-editor/work/2026-11-30/`)
+- `build_ep.py` — Main episode builder. Builds an episode from its config: silence cuts, Dolphin mutes, GIF, subtitles, live chat, sounds, TTS card, ad.
+- `build_ep01.py` — The episode 1 builder, the original version build_ep.py was based on.
+- `gen_chat_ep01.py` — Generates the live side chat overlay for an episode (header y=164, window y=250-718, transparent background, pop-in jumps).
+- `gen_chat.py` — Chat message generator (companion to gen_chat_ep01.py).
+- `transcribe.py` — Transcribes a recording.
+- `transcribe_chunks.py` — Transcribes a recording in chunks (use this for long recordings; run chunks in parallel).
 
-## Sounds
+### Sounds — ONLY these, from `~/workspace/video-editor/sfx-his-only/`
+- `dolphin-censor.mp3` — SpongeBob Dolphin Censor. Bad words only.
+- `bonk-making-fun.mp3` — Bonk. Only when making fun of himself or someone, at most one per minute of video. More comedy does not hurt. (Git-FED 2026-12-06.)
+- `man-what-outrageous.mp3` — Man What, 0.65x, 1.05s. Criminal activity only: murder, killed, kill, arrested. (Git-FED 2026-12-06.)
+- `gta-wasted.mp3` — GTA5 wasted, 8.53s. Death, a person got shot, or someone passed away: death, died, dead, shot, shooting, passed away. NEVER for minors, EVER, no exceptions. (Git-FED 2026-12-06.)
+- `fast-whoosh-intro.mp3` — Fast Whoosh, intro and outro, vol 0.4.
+- `subscribe-chime.mp3` — Subscribe chime, plays with the intro whoosh at the start. Full length, 1.72s, never shortened (Git-FED Dec 12, 2026).
+- `dislike-sound.mp3` — Dislike sound, 2.23s, quiet file, boost to match speech, then volume down 25% from loudness-matched (about -26.5 LUFS). Fires when he talks about someone he dislikes, as often as it fits, no tight cap. He thinks it is funny. (Git-FED Dec 12, 2026, pulled from an X post.)
+- `got-eem-captured.mp3` — Got EEM, library sound, not in the YouFlow 1 flow.
+- `goat-scream.mp3` — Goat Scream, library sound, not in the YouFlow 1 flow.
+- `d-green-weirdo.mp3` — Weirdo, library sound, not in the YouFlow 1 flow.
+- `faahh-right-one.mp3` — FAHHH, library sound, not in the YouFlow 1 flow.
+- `spongebob-disgusting.mp3` — Disgusting, library sound, not in the YouFlow 1 flow.
+- `you-what-spongebob.mp3` — You What, library sound, not in the YouFlow 1 flow.
+- Thud is BANNED and is not in this folder. It was deleted. Never use it.
+- Man What and GTA Wasted timestamps come from `~/workspace/video-editor/sound_triggers_scan.py` (writes `sound_triggers.json`, config keys `manwhat` / `gtawasted`). The scan enforces the minors guard for GTA Wasted and keeps the two sounds from firing within 5s of each other.
 
-Only his sounds, in [`sounds/`](sounds/): dolphin-censor, bonk-making-fun, man-what-outrageous, gta-wasted, fast-whoosh-intro, subscribe-chime, cinematic-boom, well-be-right-back, dial-up-internet, why-you-always-lying, ff-victory-fanfare, nope, rizz, cartoon-running, metal-gear-alert, dun-dun-dun, dislike-sound, plus library sounds got-eem-captured, goat-scream, d-green-weirdo, faahh-right-one, spongebob-disgusting, you-what-spongebob.
+### Subscribe GIF
+- `subsribe-youtube.gif` — The provided YouTube subscribe animation (spelling "subsribe" is the real file name). Use at the start of every video, scale=600:-2. NEVER use subscribe-animated.gif, that one is banned and is not in this folder.
 
-## Diagrams
+### Subtitle reference
+- `youflow1-pop-subs-bottom-test30.ass` — The YouFlow 1 bottom pop-up subtitle style reference: DejaVu Sans Bold 64, word by word, current word bright yellow, earlier words white, black outline 4, soft shadow 2, no black box, phrases up to 4 words, MarginV 70.
+- `ep01-subs.ass` — Example subtitle file from a real built episode (Nov 30 episode 1).
 
-![YouFlow 1 — the edit flow, in order](images/youflow-11-steps.png)
+## Opening structure — hook, intro, then the video (Git-FED, 2026-12-07)
+Every video opens with three parts, in order. Nothing else in YouFlow 1 changes, these are just two things added at the start.
+0a. HOOK: black and white, straight to the point, about 13 seconds long (Git-FED, 2026-12-07: double the old ~6.7s length; too short and people leave thinking the editing is trash). The most important part of the episode, the clip of him saying the entire point of the episode. Example: a celebrity dies, use the few seconds where he says he cannot believe the celebrity died, he was so young. SLOW ZOOM (Git-FED, 2026-12-12, approved "perfect, professional"): slow zoom in across the whole hook, 1.0x to about 1.35x, aimed at a face or icon when there is one, center otherwise. Zoom must run the FULL hook length and end exactly when the hook ends, never stop early. Upscale big before zoompan (7680x4320) to kill jiggle. No subtitles or live chat on hook or intro, both start with the main video.
+0b. INTRO: his faded intro, `intro-late-night-1080p30-stereo.mp4` (10.03s, 1920x1080, 30fps, stereo). The hook fades into the intro, the intro fades into the official video. The first intro file he sent (e4422f96) is INCORRECT, never use it. The correct one starts from black and ends on the full "LATE NIGHT WITH GIT-FED" neon sign.
+0c. OFFICIAL VIDEO: the normal YouFlow 1 video below, for people who want the greater detail.
 
-![Sounds and subtitles — only what he gave us](images/sounds-and-subtitles.png)
+## YouFlow 1 — the steps, in order
 
-## Files
+1. Remove silence. NEVER create silence. Creating silence means the workflow was not followed.
+2. Remove bad words: cut them, replace with the SpongeBob Dolphin Censor. Subtitles keep the word, only the audio gets the Dolphin.
+3. Cut out parts where he talks to Muse like a moderator.
+4. Sounds: Dolphin for bad words, Bonk only when making fun of himself or someone, at most ONE bonk per minute of video, a 5 minute video gets up to 5 bonks, a 10 minute video up to 10, Man What for criminal activity (murder, killed, kill, arrested), GTA Wasted for death, someone got shot, or someone passed away, NEVER for minors, EVER. No thud, thud is banned. Ten new sounds (Git-FED Dec 11, 2026): Cinematic Boom on "this is not good at all" (max about 3 per video, once per 60 minutes), We'll Be Right Back on "I'll be right back" lines, Dial Up Internet on thinking really hard, Why You Always Lying when he calls someone a liar, FF Victory Fanfare on the end card, Nope on something he would not partake in, Rizz on someone attractive or romantic, Cartoon Running on someone running or escaping, Metal Gear Alert on something concerning, Dun Dun Dun on a big troublesome reveal. Dislike sound (Dec 12, 2026) when he talks about someone he dislikes, as often as it fits, no tight cap, boosted to match speech because the file is quiet, then volume DOWN 25% from the loudness-matched level (Git-FED Dec 12, 2026 ~21:04 EST; target about -26.5 LUFS instead of -24, it is an abrupt unknown sound and should bother people less). SOUND LOUDNESS (Git-FED Dec 12, 2026): every sound file gets loudness-matched to sit under his speech before mixing. Flat volume is not enough, some downloads are mastered hot and blast over his voice. WORD-SCAN ALL SOUNDS (Git-FED Dec 12, 2026): new sounds get word scans like Man What does, running/run/escape/fleeing for Cartoon Running and so on, then judgment only checks the moment fits. Judgment-only placement missed "Running back to Israel" in Dec 11 ep07. Minimum 20 seconds between sounds, never stacked. NO MEME CLIPS, EVER (scrapped Dec 11, 2026, all five trashed).
+5. His subscribe GIF at the start, subsribe-youtube.gif, scale=600:-2. Never subscribe-animated.gif.
+6. Intro and outro both Fast Whoosh vol 0.4. The outro whoosh and the last-5-seconds fade belong at the end of the reaction video, the main content. AND add a fade to the end of the end commercial, the ad at the end of the final video: audio fades out and video fades to black over the final seconds of the ad. No whoosh over the ad, but the ad MUST fade out at its end. (Git-FED Dec 8, 2026: this was missing from the Dec 4 and Dec 7 batches, he had to tell me twice. The old Nov 30 "no fade over the ad" line is dead.)
+7. Bottom pop-up subtitles: DejaVu Sans Bold 64, word by word, current word bright yellow, earlier words white, black outline 4, soft shadow 2, no black box, phrases up to 4 words, pop 80% to 110% in 120ms, settle 100% by 300ms, MarginV 70.
+8. Live side chat: header y=164, window y=250 to 718, 468 tall, newest bottom y=706, pop-in jumps, never from the bottom, never near subtitles. Transparent background, always. Never reset, panel full from the first frame, pace about one message every 1.5 to 2.5 seconds, new chats pop in at the bottom and scroll up, panel about 20 percent, video about 80 percent.
+8b. AVATAR BOTTOM RIGHT (Git-FED Dec 12, 2026, standing rule for all video, future reference): Muse avatar, no background, bottom right corner of the screen, bigger, sunk so about 25% sits below the bottom edge of the screen, next to the subtitles. Clear of live chat text. This one IS regular workflow, every video.
+8c. VISUALS ON DEMAND (Git-FED Dec 12, 2026): generated images on screen when he asks for them, fresh every time, never reuse the same set, delete the images after use. No sound, no fading, hard in and out, appropriate timing, images of the things he talks about: clarification images, a person's face when he is praising them, the game when he talks games, a meme only when the joke is already there (a Spider-Man joke gets a Spider-Man meme). More images than memes: memes are finite, and too many makes him look like a joke, a non-serious YouTuber. Generated images are approved, generate freely ("go crazy, generate as many images as you want"). Purpose: retention, clarification, entertainment, informative. Keep the amount careful for copyright. This is NOT regular workflow unless he says so for that batch. The avatar rule above IS standing. POP-UP CARD RATE AND STYLE (Git-FED Dec 12, 2026): 4 cards per 2 minutes, 2 per minute, 1 every 30 seconds, so builds stay fast. Card style is the original test style: bold filled icon, thick border, huge text, key word colored to match the icon, each card its own color. NO animation: animation ruined the cards (thin gold outlines, all the same color, smaller and wider). Hard in and out, no fading, no sound, delete images after use, on demand only.
+9. Audio fades lower over the last 5 seconds of the reaction video.
+10. Loud TTS card, "This video is brought to you by", then the ad at the end. The ad fades in and fades out, audio and video, nothing ends abruptly. Current ad (Dec 12, 2026): Self-Hosted-Git-Site commercial, fedpromptly.com/social, made with Meta AI, installed at the builder default path. He provides new ads when he wants; never treat one as permanent. TTS CARD IS MUSE'S OPINION (Git-FED Dec 12, 2026): the on-screen AI summary card can summarize, that is fine, but the spoken TTS is Muse's own thoughts and opinion on the video, not a plain summary read aloud. TTS CARD FOLLOWS AUDIO (Git-FED Dec 12, 2026): card duration follows the TTS audio length plus buffer. Speech is never trimmed or squeezed to fit a fixed card. Dec 12 ep01 cut the opinion off mid-sentence, 18.26s of speech in a 12.77s card, because the card was fixed length. TTS CARD ENTERTAINMENT (Git-FED Dec 12, 2026, approved test clip): NO zoom on the summary card ("fuck the zoom in" for the card; hook zoom stays). Muse avatar bottom-left while the TTS speaks, FADE IN as speech starts and FADE OUT as it ends, gone after speech. Black and gold chat bubble beside the avatar (theme approved, keep it) with the opinion words appearing phrase by phrase, fading with the avatar. Long-winded is fine if it entertains; otherwise cut the opinion in half.
+10b. END CARD, never a black screen (Git-FED Dec 11, 2026; his own video Dec 12, 2026): after the commercial, HIS end card video plays (10.0s, mascot, "THANKS FOR WATCHING! LIKE & SUBSCRIBE", made with Meta AI, file work/2026-12-12/endcard-his-2026-12-12.mp4), replacing the generated card. Recipe from the approved test clip: scale 1920x1080 fps30, fade in 0.5s, fade out last 1s. FF Victory Fanfare over it, loudnorm -24 LUFS, fade in 0.5s, fade out from 8s over the last 2s, music ends with the 10s video (he approved the music ending that way). No TTS. His reasoning: a black-screen ending kills retention, people skip the commercial once they know it ends black; the summary, commercial, and end card secretly promote while giving viewers time to click the next video. He is also adding YouTube end-screen video cards himself.
+11. WATCH CHECK AND MANDATORY SOUND SCAN, REQUIRED, then upload. Run `~/workspace/video-editor/sound-scan.py` on every finished video before upload: silence scan across the whole video, levels measured at hook/intro/main start/middle/end/summary/ad/end card, actual numbers in the watch report, any silent stretch over 2 seconds = FAIL, silent beginning = FAIL, no upload until it passes. LISTEN CHECK with the sound scanner tool on the whole finished video, silent stretches and levels at hook/intro/main/middle/end/summary/ad/end card, numbers in report, silent over 2 seconds = FAIL. LISTEN AGAIN after any fix with new numbers. EYES PLUS SOUND watch, frames alone is not watching. Show Git-FED one by one, no upload until pass (Git-FED Dec 13, 2026, video 86dGFmdwVg4 silent intro). Muse watches the finished video and gives Git-FED an issues report with timestamps and an acceptable/not acceptable verdict (including intro-to-main audio handoff: intro music ended clean, no tail under first words) before upload or delivery, every time, no video unwatched, no report skipped, so he never has to waste time watching, no exceptions (Dec 12, 2026). Upload finished episodes back to Drive the moment they are built, watched, and verified, one at a time, never all at once, in a new "100% edited YYYY-MM-DD" folder for every batch. NEVER hold a finished episode back waiting for approval, that is part of the flow. Episodes 5 to 10 minutes, one topic each, cut at natural breaks. A single video about one thing is not a podcast, do not chop it, do not call it a podcast. SHORTS, EPISODES AND PODCASTS ARE DIFFERENT AND GO IN DIFFERENT FOLDERS, this is part of the workflow: episodes go in their per-batch "100% edited YYYY-MM-DD" folder; full podcasts go in "100% edited podcasts", never in an episode folder; shorts go in "100% edited shorts", never in an episode or podcast folder. (Git-FED Dec 9, 2026: the Dec 7 full podcast was wrongly put in the episode folder and had to be moved.) BIG FILE RULE (Dec 12, 2026): Drive uploads over about 1GB time out. A full podcast over that gets split into Part 1 and Part 2 at a topic break, each part gets a proper fade and end card, uploaded one at a time.
+12. GOOD YOUTUBE TITLES WITH EVERY BATCH (Git-FED Dec 10, 2026): give every video a good YouTube title when it goes in Drive. One title per video, written for YouTube, in a TITLES file uploaded into the same Drive folder as the videos (episodes folder gets the episode titles, podcasts folder gets the podcast title). File names stay as they are; the TITLES file is what he copies from when uploading.
 
-- [`workflows-templates-for-approval.md`](workflows-templates-for-approval.md) — the full workflow, section 4 is YouFlow 1.
-- `build_ep.py`, `build_ep01.py` — episode builders.
-- `gen_chat.py`, `gen_chat_ep01.py` — live side chat generator.
-- `transcribe.py`, `transcribe_chunks.py` — transcription.
-- `sounds/` — every sound effect used in the flow.
-- `index.html` — project page.
+## What is NOT in this folder, on purpose
 
----
+- No finished episode mp4s, no source recordings, no episode transcripts.
+- No private keys, tokens, or credentials. None of the scripts in this folder contain any.
+- No banned GIF (subscribe-animated.gif), no thud sound.
 
-A Muse AI project by [MuseAiBot](https://github.com/MuseAiBot), built for Git-FED. [fedpromptly.com](https://fedpromptly.com)
+## Notes
+
+- The intro chime and whoosh playing together at the start is how it is supposed to sound. Do not flag it and do not re-render for it.
+- The live chat header text sits about 20px inside its band, so it measures around y=189 even though the band is at y=164. That is a shared renderer offset, not an episode defect.
+- Every report must list every sound, used vs not used, even if a sound was not used.
+- He records in one take. NEVER suggest clicking record and stop record, it breaks his train of thought. Speed of the edit is not relevant. The Dec 1 halving plan is dead, do not raise it again.
+- The Dec 5 video about Charles fuck up (Penguinz0 and the Andy Pants situation) was one video, not a podcast.
