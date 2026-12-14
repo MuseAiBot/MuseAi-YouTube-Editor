@@ -3,6 +3,8 @@
 Every report lists every sound, used vs not used. Never omit a sound.
 
 ## SOUND EFFECT OPTIMIZATION (Git-FED definition, 2026-12-14)
+SOUND SAME OR LOWER THAN VOICE (Git-FED Dec 14, 2026 ~18:14 EST): all sound effects must be the same volume as Git-FED voice or lower, never higher, never overtake his voice at all. Any sound effect above his voice = FAIL, lower it to his voice level or below and measure again. This is stricter than the old significantly-higher wording: same or lower, no exceptions.
+MEMES EQUAL MIX (Git-FED Dec 14, 2026 ~18:10-18:12 EST): use an equal amount of meme images and playable meme videos (example 5 images, 5 clips). Meme IMAGES go the old way, NOT full screen, the way they were used before (small pop-up style). Meme VIDEOS/CLIPS go FULL SCREEN, take over the entire screen and everything visual, only his voice stays. Both NO SOUND, NO FADE in or out, hard in and out, voice keeps going.
 No sound should be significantly higher than the other sounds, and none of them should be significantly higher than Git-FED voice. ALL sounds measured against the other sounds and against his voice, numbers side by side in the report. Any sound significantly higher than the others or significantly higher than him = FAIL, lower it and measure again. No sound ships unmeasured. Flat volume is not enough, downloads mastered hot blast over his voice.
 - Target: sounds loudness-matched to sit under speech, about -24 LUFS when speech is about -25.84 LUFS integrated.
 - Dislike exception: boost quiet file to match speech, then volume DOWN 25% (about -26.5 LUFS).
