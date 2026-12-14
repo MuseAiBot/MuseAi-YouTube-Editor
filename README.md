@@ -1,5 +1,14 @@
 # Muse AI YouTube Editor — YouFlow 1
 
+
+![Dec 12 ep01: live chat, pop-up subtitles, avatar bottom right](images/ep01-cards-chat-avatar.jpg)
+
+![Dec 12 ep07: I Edit All My Videos With Muse AI](images/ep07-editor-workflow.jpg)
+
+![Dec 12 ep05: The ENTIRE Police Force Resigned in Oklahoma](images/ep05-police-force.jpg)
+
+![Dec 12 ep08: I Am Making My Own Game With AI, FED-13 Part 1](images/ep08-fed13-game.jpg)
+
 ## Current everything (updated 2026-12-14)
 - Full workflow below. Sounds: [SOUNDS.md](SOUNDS.md), all triggers + sound effect optimization. Memes: [MEMES-100.md](MEMES-100.md), 100 popular memes, NO SOUND, NO FADE. Scanner: [sound-scan.py](sound-scan.py), listen check whole video.
 
