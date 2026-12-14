@@ -1,0 +1,106 @@
+# 100 Popular Memes/GIFs for Silent No-Fade Use (2026-12-14)
+
+Git-FED rule: memes NO SOUND, no fade in or out, hard in/out, voice keeps going, length does not matter. Familiarity first: old well-known memes are overused but instantly recognized; new ones are niche and predictable. This list picks world-famous familiarity over novelty. No downloads yet, source links only.
+
+| # | Name | Moment it fits | Source link |
+|---|---|---|---|
+| 1 | Pointing Rick Dalton / Leonardo DiCaprio Pointing | Spots or names something familiar, excited recognizing it | https://knowyourmeme.com/sensitive/memes/pointing-rick-dalton |
+| 2 | Spider-Man Pointing at Spider-Man | Two people or brands doing same thing calling each other out | https://knowyourmeme.com/memes/spider-man-pointing-at-spider-man |
+| 3 | Roll Safe | Dumb idea presented like smart fake logic | https://knowyourmeme.com/memes/roll-safe |
+| 4 | Drakeposting | Rejecting one option, approving better one | https://knowyourmeme.com/memes/drakeposting |
+| 5 | I Understood That Reference | Catches a reference, wants credit | https://knowyourmeme.com/memes/i-understood-that-reference |
+| 6 | Leonardo DiCaprio Laughing | Smug laugh, joke is on them | https://knowyourmeme.com/memes/leonardo-dicaprio-laughing |
+| 7 | Michael Jordan Laughing | Claim so delusional it deserves head-back laugh | https://knowyourmeme.com/memes/michael-jordan-laughing |
+| 8 | Mocking SpongeBob | Repeating words back mocking sarcastic | https://knowyourmeme.com/memes/mocking-spongebob |
+| 9 | Yao Ming Face / Bitch Please | Dismissive laugh at weak take | https://knowyourmeme.com/memes/yao-ming-face-bitch-please |
+| 10 | Spanish Laughing Guy / El Risitas | Uncontrollable laughing fit | https://knowyourmeme.com/memes/people/spanish-laughing-guy-el-risitas-interview-parodies |
+| 11 | Surprised Pikachu | Fake shock at predictable result | https://knowyourmeme.com/memes/surprised-pikachu |
+| 12 | Blinking White Guy | Stunned double-take at wild claim | https://knowyourmeme.com/memes/blinking-white-guy |
+| 13 | Monkey Puppet | Awkward side-eye, caught or callout lands | https://knowyourmeme.com/memes/monkey-puppet |
+| 14 | Vince McMahon Reaction | Escalating amazement each detail bigger | https://knowyourmeme.com/memes/vince-mcmahon-reaction |
+| 15 | Kevin Home Alone Screaming | Panic scream at scare, price, disaster | https://giphy.com/gifs/disneyplus-disney-plus-home-alone-m6YGUpx6rJBbIn50he |
+| 16 | Confused Travolta | Looking around lost, point missing | https://knowyourmeme.com/memes/confused-travolta |
+| 17 | Confused Math Lady | Numbers or logic will not add up | https://knowyourmeme.com/memes/confused-math-lady |
+| 18 | Confused Nick Young | Blank confusion, statement makes no sense | https://knowyourmeme.com/memes/confused-nick-young-swaggy-p |
+| 19 | Futurama Fry / Not Sure If | Squinting suspicion, serious or stupid | https://knowyourmeme.com/memes/futurama-fry-not-sure-if |
+| 20 | Side Eyeing Chloe | Concerned side-eye at questionable claim | https://knowyourmeme.com/memes/side-eyeing-chloe |
+| 21 | Facepalm (Picard) | Dumb preventable mistake recounted | https://knowyourmeme.com/memes/facepalm |
+| 22 | Desk Flip / Table Flip | Peak rage, most infuriating point | https://knowyourmeme.com/memes/desk-flip |
+| 23 | My Brain is Full of Fuck (Jackie Chan) | Logic so stupid it hurts | https://knowyourmeme.com/memes/my-brain-is-full-of-fuck |
+| 24 | Rage Guy | Small annoyance boils over | https://knowyourmeme.com/memes/rage-guy-fffffuuuuuuuu/ |
+| 25 | Are You Serious Face | Baffling claim, overwhelming ignorance | https://knowyourmeme.com/memes/are-you-serious-face-seriously |
+| 26 | Robert Downey Jr. Eye Roll | Bragging or stating obvious | https://knowyourmeme.com/memes/robert-downey-jr-eye-roll |
+| 27 | I Don't Want to Live on This Planet Anymore | Behavior so gross it ends argument | https://knowyourmeme.com/memes/i-dont-want-to-live-on-this-planet-anymore |
+| 28 | Mourinho Disgust | Nasty thing, headphones off | https://knowyourmeme.com/memes/mourinho-disgust |
+| 29 | Disgusted Homelander | Staring down gross embarrassing act | https://trending.knowyourmeme.com/editorials/guides/what-is-the-disgusted-homelander-meme-the-reaction-image-of-homelander-staring-from-the-boys-explained |
+| 30 | McKayla Maroney is Not Impressed | Hype did not deliver | https://knowyourmeme.com/memes/mckayla-maroney-is-not-impressed |
+| 31 | Ew, David (Alexis Rose) | Recoiling at tacky gross thing | https://giphy.com/gifs/XGhAsbZgxMv65JOJvc |
+| 32 | Awkward Party Reaction | Room judging embarrassing confession | https://knowyourmeme.com/memes/awkward-party-reaction |
+| 33 | Denzel Washington Cringe Face | Joke falls flat, forced chuckle | https://knowyourmeme.com/memes/denzel-washingtons-cringe-face |
+| 34 | Homer Simpson Backs Into Bushes | Embarrassed exit, disappear | https://knowyourmeme.com/memes/homer-simpson-backs-into-bushes |
+| 35 | This Is Fine | Calm denial while falling apart | https://knowyourmeme.com/memes/this-is-fine |
+| 36 | Citizen Kane Clapping | Strong point, big applause | https://knowyourmeme.com/memes/citizen-kane-clapping |
+| 37 | Slow Clap | Sarcastic praise for dumb move | https://knowyourmeme.com/memes/slow-clap |
+| 38 | Borat Double Thumbs Up | Simple yes that is good | https://tenor.com/view/borat-thumbs-up-gif-3548066 |
+| 39 | Nicole Kidman Seal Clap | Awkward polite mocking praise | https://giphy.com/gifs/mashable-oscars-clapping-3o84U6E7YQLb1w7StW |
+| 40 | Chuck Norris Thumbs Up | Final verdict, passed test | https://giphy.com/gifs/nice-thumbsup-chucknorris-8YKstBTN4i68E |
+| 41 | Success Kid | Small win feels huge | https://knowyourmeme.com/memes/success-kid-i-hate-sandcastles |
+| 42 | Leonardo DiCaprio Gatsby Toast | Cheers to a win | https://knowyourmeme.com/memes/great-gatsby-reaction-leonardo-dicaprio-toast |
+| 43 | Kermit Flailing Arms | Pure excitement, big news | https://giphy.com/gifs/K3kR9EZj8Uwk8 |
+| 44 | Supa Hot Fire Crowd | Killer line, room loses mind | https://knowyourmeme.com/memes/people/supa-hot-fire |
+| 45 | Jonah Hill Excited Screaming | Over-top hype announcement | https://tenor.com/view/jonah-hill-excited-wow-screaming-shouting-gif-17317679 |
+| 46 | Shut Up And Take My Money | Want to buy instantly | https://knowyourmeme.com/memes/shut-up-and-take-my-money |
+| 47 | Make It Rain | Payday, money flex | https://giphy.com/gifs/lil-wayne-make-it-rain-fat-joe-26BkNWJRmCiI3AnLO |
+| 48 | Mr. Burns Excellent | Money scheme paid off | https://giphy.com/gifs/adweek-simpsons-adweek-bATq9Ga54acx2 |
+| 49 | Scrooge McDuck Money Swim | Rich, stacking cash goal | https://giphy.com/gifs/money-rich-scrooge-mcduck-26FPLMDDN5fJCir0A |
+| 50 | Wolf of Wall Street Throwing Money | Reckless rich flex | https://tenor.com/view/wolf-of-wall-street-throwing-money-leonardo-dicaprio-gif-13870903764728620724 |
+| 51 | Obama Mic Drop | Argument ended, nothing left | https://knowyourmeme.com/memes/mic-drop |
+| 52 | Deal With It Sunglasses | Smug closing truth | https://knowyourmeme.com/memes/deal-with-it |
+| 53 | Joker Walking Away From Explosion | Chaos hot take, walks unbothered | https://tenor.com/view/the-dark-knight-heath-ledger-gif-21370390 |
+| 54 | Grandpa Simpson Walking In and Out | Sees dumb toxic, backs out | https://knowyourmeme.com/memes/grandpa-simpson-walking-in-and-out |
+| 55 | Galaxy Brain / Expanding Brain | Idea escalates absurd overthought | https://knowyourmeme.com/memes/galaxy-brain/ |
+| 56 | Mr. Bean Waiting | Waiting reply, delivery, person forever | https://knowyourmeme.com/memes/mr-bean-waiting |
+| 57 | Pablo Escobar Waiting | Sad empty staring, nobody shows | https://knowyourmeme.com/memes/pablo-escobar-waiting |
+| 58 | Skeleton Waiting | Waited so long skeleton | https://knowyourmeme.com/memes/cultures/skeletons |
+| 59 | Judge Judy Tapping Watch | Impatient hurry up waiting | https://giphy.com/gifs/mrw-wait-title-VtUrqIbEU2tuo |
+| 60 | Michael Jackson Eating Popcorn | Watching drama fight unfold | https://knowyourmeme.com/memes/popcorn-gifs |
+| 61 | Stephen Colbert Eating Popcorn | Drama about to get good | https://giphy.com/gifs/popcorn-reaction-this-gonna-be-good-tFK8urY6XHj2w |
+| 62 | Jon Stewart Eating Popcorn | Frantic snacking tense scandal | https://giphy.com/gifs/popcorn-jon-stewart-E3xXqq617AaFW |
+| 63 | Kermit Sipping Tea | Shady truth, none of my business | https://knowyourmeme.com/memes/kermit-sipping-tea-but-thats-none-of-my-business |
+| 64 | Dis Gon B Gud | Before fight meltdown, taking seat | https://knowyourmeme.com/memes/dis-gon-b-gud |
+| 65 | Sweating Jordan Peele | Put on spot, about caught | https://knowyourmeme.com/memes/sweating-jordan-peele |
+| 66 | Daily Struggle / Two Buttons | Torn two bad choices | https://knowyourmeme.com/memes/daily-struggle-two-buttons |
+| 67 | monkaS | High tension about go wrong | https://knowyourmeme.com/memes/monkas |
+| 68 | Sweating Towel Guy | Awkward anxiety playing cool | https://knowyourmeme.com/memes/sweating-towel-guy |
+| 69 | Grumpy Cat | Flat no, unimpressed annoyed | https://knowyourmeme.com/memes/grumpy-cat |
+| 70 | Doge | Side-eye sarcastic wow | https://giphy.com/explore/doge |
+| 71 | Woman Yelling at a Cat | Heated argument, calm other side | https://knowyourmeme.com/sensitive/memes/woman-yelling-at-a-cat |
+| 72 | Keyboard Cat | Play someone off after fail | https://knowyourmeme.com/sensitive/memes/keyboard-cat |
+| 73 | Is This a Pigeon? | Confidently mislabeling obvious | https://knowyourmeme.com/memes/is-this-a-pigeon |
+| 74 | Crying Jordan | Painful loss defeat fail | https://giphy.com/gifs/giphycam-meme-jordan-crying-face-mj-3o6EhNnoVpx2LbfVnO |
+| 75 | Disaster Girl | Smug chaos burns background | https://giphy.com/explore/disaster-girl |
+| 76 | Distracted Boyfriend | Tempted new thing ignore focus | https://knowyourmeme.com/memes/distracted-boyfriend |
+| 77 | Gru's Plan | Plan backfires step three | https://knowyourmeme.com/memes/grus-plan |
+| 78 | The Rock Eyebrow Raise | Suspicious claim does not add up | https://knowyourmeme.com/memes/the-rocks-eyebrow-raise |
+| 79 | Are You Sure About That? | Doubting bold false statement | https://knowyourmeme.com/memes/are-you-sure-about-that |
+| 80 | Khaby Lame Shrug | Obvious simple solution | https://knowyourmeme.com/memes/khaby-lame-shrug-its-that-simple |
+| 81 | One Does Not Simply | Task harder than sounds | https://knowyourmeme.com/memes/one-does-not-simply-walk-into-mordor |
+| 82 | Hide the Pain Harold | Smiling through pain bad news | https://knowyourmeme.com/memes/hide-the-pain-harold |
+| 83 | Trollface | Trolling prank gotcha | https://knowyourmeme.com/memes/trollface |
+| 84 | Evil Kermit | Tempted lazy selfish bad idea | https://knowyourmeme.com/memes/evil-kermit |
+| 85 | Change My Mind | Controversial debatable opinion | https://knowyourmeme.com/memes/steven-crowders-change-my-mind-campus-sign |
+| 86 | Arthur's Fist | Holding back anger frustration | https://knowyourmeme.com/memes/arthurs-fist |
+| 87 | Condescending Wonka | Sarcastic tell me more | https://knowyourmeme.com/memes/condescending-wonka-creepy-wonka |
+| 88 | Most Interesting Man in the World | Smooth confident brag | https://knowyourmeme.com/memes/the-most-interesting-man-in-the-world |
+| 89 | Bad Luck Brian | Embarrassing bad luck outcome | https://knowyourmeme.com/memes/bad-luck-brian |
+| 90 | Stonks | Money dumb financial decision up | https://knowyourmeme.com/memes/stonks |
+| 91 | Yes Chad | Proudly owning insult take | https://knowyourmeme.com/memes/yes-chad |
+| 92 | Draw 25 | Refusing obvious, worse penalty | https://knowyourmeme.com/memes/draw-25 |
+| 93 | Batman Slapping Robin | Shutting down dumb statement | https://knowyourmeme.com/memes/my-parents-are-dead-batman-slapping-robin |
+| 94 | Panik Kalm Panik | Panic false relief panic again | https://knowyourmeme.com/editorials/guides/whats-the-panik-kalm-meme-the-origin-of-the-panic-calm-exploitable-meme-explained |
+| 95 | Dramatic Chipmunk | Dramatic reveal shocked stare | https://knowyourmeme.com/memes/dramatic-chipmunk |
+| 96 | Brace Yourselves Winter Is Coming | Warning big thing about hit | https://knowyourmeme.com/memes/brace-yourselves-winter-is-coming |
+| 97 | Bugs Bunny No | Flat deadpan refusal | https://knowyourmeme.com/memes/bugs-bunny-no |
+| 98 | It's a Trap! | Warning setup ambush bait | https://knowyourmeme.com/memes/its-a-trap |
+| 99 | Press F to Pay Respects | RIP failure mock mourning | https://knowyourmeme.com/sensitive/memes/press-f-to-pay-respects |
+| 100 | Awkward Look Monkey Puppet | Pretending not notice uncomfortable moment | https://knowyourmeme.com/memes/awkward-look-monkey-puppet |
