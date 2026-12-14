@@ -1,5 +1,29 @@
 # Muse AI YouTube Editor — YouFlow 1
 
+## Current everything (updated 2026-12-14)
+- Full workflow below. Sounds: [SOUNDS.md](SOUNDS.md), all triggers + sound effect optimization. Memes: [MEMES-100.md](MEMES-100.md), 100 popular memes, NO SOUND, NO FADE. Scanner: [sound-scan.py](sound-scan.py), listen check whole video.
+
+### Full workflow, short form
+0. Hook black and white, slow zoom, subtitles, lands on speech not silence, builder refuses silent hook, sound checked.
+1. Remove silence, never create silence.
+2. Bad words cut, Dolphin, subtitles keep word.
+3. Moderator talk cut.
+4. SOUND EFFECT OPTIMIZATION: ALL sounds, no sound significantly higher than the other sounds, none significantly higher than Git-FED voice.
+5. Subscribe GIF at start.
+6. Whoosh in and out, chime full.
+7. Bottom pop-up subtitles.
+8. Live chat transparent, avatar bottom right, pop-up cards 4 per 2 minutes. Memes NO SOUND, NO FADE in or out, hard in/out, voice keeps going, length does not matter.
+9. Main end fade, outro whoosh.
+10. TTS opinion card fade out, ad fade in and out.
+11. His end card, fanfare fade.
+12. LISTEN CHECK: scanner listens whole video, silent stretch over 2 seconds fails, levels at hook/intro/main/middle/end/summary/ad/end card.
+13. Listen again after any fix, new numbers.
+14. Eyes plus sound watch, issues with timestamps, verdict.
+15. PROOF shown every report: number, title, sound numbers, Drive link. No proof, not done.
+16. Show Git-FED one by one, no upload until pass.
+17. Titles file with every batch.
+
+
 ## ONE TOPIC ONLY — THIS IS A BIG DEAL
 Every video is ONE topic only. Never blend 2 random topics into one video. Never chop 2 topics into one episode. A video under 10 minutes with more than one topic makes no sense at all. YouTube's algorithm is tricky, a podcast can be more than one topic, a short video cannot. If a source segment covers two topics, split it into two videos, one topic each. This rule sits at the top of YouFlow 1 because it outranks everything below it. (Git-FED, 2026-12-05 ~09:55 EST. Raised because the Dec 4 batch merged topics in several episodes, including episode 10, NPC Videos and Top Muse AI Agent Projects, and the Nov 30 batch merged two topics in episode 8.)
 
