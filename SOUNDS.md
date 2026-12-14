@@ -39,7 +39,7 @@ man-what-original.mp3 is the untouched original, not in flow; man-what-outrageou
 Thud (deleted), Vine Boom, record scratch, bruh, Pokemon sounds, YouTube Popular Pack, old Nov 27 Man What recreation, banned GIF subscribe-animated.gif, meme clips WITH SOUND.
 
 ## Memes
-Leo / Spider-Man and the 100 popular memes in MEMES-100.md: NO SOUND, NO FADE in or out, hard in/out, voice keeps going, length does not matter. Familiarity first.
+Leo / Spider-Man and the 100 popular memes in MEMES-100.md: NO SOUND, NO FADE in or out, hard in/out, voice keeps going, length does not matter. Familiarity first. "use those 100 memes if drive" (Git-FED Dec 14, 2026): use those 100 memes in Drive, the silent 100-meme Drive folder inside Videos: https://drive.google.com/drive/folders/1w5ITNe-A67KTv-UUImXOhsVSJhDyl4By .
 
 ## Listen check
 sound-scan.py listens to the whole finished video: silence scan + levels at hook/intro/main/middle/end/summary/ad/end card. Silent stretch over 2s = FAIL. Listen again after any fix. Proof in every report: number, title, sound numbers, Drive link. Show Git-FED one by one, no upload until pass.

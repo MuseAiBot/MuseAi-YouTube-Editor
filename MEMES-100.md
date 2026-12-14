@@ -1,6 +1,6 @@
 # 100 Popular Memes/GIFs for Silent No-Fade Use (2026-12-14)
 
-Git-FED rule: memes NO SOUND, no fade in or out, hard in/out, voice keeps going, length does not matter. Familiarity first: old well-known memes are overused but instantly recognized; new ones are niche and predictable. This list picks world-famous familiarity over novelty. No downloads yet, source links only.
+Git-FED rule: memes NO SOUND, no fade in or out, hard in/out, voice keeps going, length does not matter. Familiarity first: old well-known memes are overused but instantly recognized; new ones are niche and predictable. This list picks world-famous familiarity over novelty. Source links below. "use those 100 memes if drive" (Git-FED Dec 14, 2026): use those 100 memes in Drive, the silent 100-meme Drive folder inside Videos: https://drive.google.com/drive/folders/1w5ITNe-A67KTv-UUImXOhsVSJhDyl4By . Memes from that folder go in silent, no sound, no fade, hard in and out, his voice keeps going underneath.
 
 | # | Name | Moment it fits | Source link |
 |---|---|---|---|
