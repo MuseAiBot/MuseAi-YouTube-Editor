@@ -93,6 +93,7 @@ These are the details that must never be forgotten, written out in full sentence
 - Titles with every batch: one good YouTube title per video in a TITLES file in the same Drive folder as the videos.
 - Follow the workflow for ALL test videos, no shortcuts, full YouFlow 1 every time, outros included.
 - Show the updated workflow every change: every workflow change, even the slightest, show Git-FED the entire updated workflow top to bottom without him asking.
+- Episode 01 and episode 02 are the redo priority with the approved avatar animation, because episode 01 previously had a still avatar, so episode 01 is redone too, and both episodes are finished and shown one by one before the rest of the videos.
 
 ## ONE TOPIC ONLY — THIS IS A BIG DEAL
 Every video is ONE topic only. Never blend 2 random topics into one video. Never chop 2 topics into one episode. A video under 10 minutes with more than one topic makes no sense at all. YouTube's algorithm is tricky, a podcast can be more than one topic, a short video cannot. If a source segment covers two topics, split it into two videos, one topic each. This rule sits at the top of YouFlow 1 because it outranks everything below it. (Git-FED, 2026-12-05 ~09:55 EST. Raised because the Dec 4 batch merged topics in several episodes, including episode 10, NPC Videos and Top Muse AI Agent Projects, and the Nov 30 batch merged two topics in episode 8.)
@@ -225,3 +226,4 @@ These are the details that must never be forgotten, written out in full sentence
 - Titles with every batch: one good YouTube title per video in a TITLES file in the same Drive folder as the videos.
 - Follow the workflow for ALL test videos, no shortcuts, full YouFlow 1 every time, outros included.
 - Show the updated workflow every change: every workflow change, even the slightest, show Git-FED the entire updated workflow top to bottom without him asking.
+- Episode 01 and episode 02 are the redo priority with the approved avatar animation, because episode 01 previously had a still avatar, so episode 01 is redone too, and both episodes are finished and shown one by one before the rest of the videos.
