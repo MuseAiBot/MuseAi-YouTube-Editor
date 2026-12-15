@@ -143,3 +143,4 @@ Sounds list exists: `sounds-definitive-list.md`, files in `sfx-his-only/` (23 fi
 | You What (library only) | you-what-spongebob.mp3 | shocked, confused, ridiculous statement / shock / bafflement | you what, insane, ridiculous | shocked confusion; library only, max 3 if ordered |
 
 Banned, never trigger: thud, Vine boom, record scratch, bruh, Pokemon pack, Popular Pack, old Man sound, banned subscribe GIF.
+ MEMES BIGGER + NO BORDERS (Git-FED Dec 15, 2026): memes BIGGER center 720x540 at x=600, y=230 on 1920x1080 (poor vision, daylight), clear of subtitles. NO BORDERS: crop-fill, never pad; trim baked-in border bars from the meme source first, then crop-fill the box. Double/triple check every meme frame (start, middle, end) for borders before done. A meme whose border cannot be fixed gets removed/replaced, never shipped with a border.
