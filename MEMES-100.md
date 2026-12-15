@@ -104,3 +104,15 @@ Git-FED rule: memes NO SOUND, no fade in or out, hard in/out, voice keeps going,
 | 98 | It's a Trap! | Warning setup ambush bait | https://knowyourmeme.com/memes/its-a-trap |
 | 99 | Press F to Pay Respects | RIP failure mock mourning | https://knowyourmeme.com/sensitive/memes/press-f-to-pay-respects |
 | 100 | Awkward Look Monkey Puppet | Pretending not notice uncomfortable moment | https://knowyourmeme.com/memes/awkward-look-monkey-puppet |
+
+## IMPORTANT DETAILS CANT FORGET
+- Memes CENTER, final: equal meme clips and meme images (example 5 clips, 5 images), both same pop-up size CENTER screen (480x360 centered at x=720, y=300 on 1920x1080).
+- Follow the workflow for ALL test videos, no shortcuts, full YouFlow 1 every time.
+- Listen proof every video: sound scanner listens to the whole finished video, numbers at hook/intro/main/middle/end/summary/ad/end card in the report, silent stretch over 2 seconds = FAIL, listen again after any fix with new numbers. No proof shown = not done.
+- No competing pop-up cards: get rid of the other pop-up card while memes are on screen, drop or retime cards so nothing competes with the memes.
+- Nothing overlapping, ever: no meme over a pop-up card, no card over a meme, no overlap with chat, avatar, or subtitles.
+- Clear of the subtitles: memes never touch or cover the subtitle line.
+- Equal images and clips: equal amount of meme images and playable meme clips, both same pop-up size.
+- Silent, no fade: memes NO SOUND, NO FADE in or out, hard in and out, voice keeps going.
+- Dolphin a little lower than voice: bad words cut, Dolphin censor a little lower than Git-FED voice, never louder than his voice (builder VOL dolphin 0.82, about -26.4 LUFS, below voice about -25.84 LUFS integrated), subtitles keep the word.
+- Show the updated workflow every change: every workflow change, even the slightest, show Git-FED the entire updated workflow top to bottom without him asking.
