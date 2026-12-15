@@ -115,4 +115,6 @@ Git-FED rule: memes NO SOUND, no fade in or out, hard in/out, voice keeps going,
 - Equal images and clips: equal amount of meme images and playable meme clips, both same pop-up size.
 - Silent, no fade: memes NO SOUND, NO FADE in or out, hard in and out, voice keeps going.
 - Dolphin a little lower than voice: bad words cut, Dolphin censor a little lower than Git-FED voice, never louder than his voice (builder VOL dolphin 0.82, about -26.4 LUFS, below voice about -25.84 LUFS integrated), subtitles keep the word.
+- Step 3 moderator cut ONLY on Muse3 cue: cut moderator talk only when Git-FED asks saying Muse3, otherwise keep it. No Muse3 cue = keep moderator talk.
+- Step 10 TTS true/false trustworthy score: TTS opinion card shows true statements number and false statements number, score difference = trustworthy score (true minus false).
 - Show the updated workflow every change: every workflow change, even the slightest, show Git-FED the entire updated workflow top to bottom without him asking.
