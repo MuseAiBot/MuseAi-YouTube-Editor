@@ -9,6 +9,12 @@
 
 ![Dec 12 ep08: I Am Making My Own Game With AI, FED-13 Part 1](images/ep08-fed13-game.jpg)
 
+## Description
+
+YouFlow 1 is Git-FED's Muse AI YouTube editing workflow, and it turns one recorded topic into one finished, watchable episode. Every video covers one topic only, opens with a black-and-white hook that slowly zooms in and lands on real speech, and then moves into the main video with the silence removed, the bad words cut, and bottom pop-up subtitles on screen the whole time. A transparent live chat runs beside the video, silent memes appear in the center of the screen on the exact words being spoken, and every sound effect is measured so it never plays louder than Git-FED's voice. The video closes with a spoken Muse opinion card that shows the true and false statement numbers and the trustworthy score, then the advertisement, then Git-FED's end card outro, and nothing is delivered until the whole finished video has passed the sound scan and been shown to Git-FED one by one with proof.
+
+The approved avatar animation is avatar-test-6, the fake flip with no stretch, approved YES by Git-FED on December 15, 2026. Super Muse 3 avatar bigger bottom-right, very slow NONSTOP slight horizontal fake flip like about to turn left/right but does not complete turn, clearly 2D, perspective narrowing, NO stretching/squashing/sliding/vertical sway, never exceeds original bounds, 4s regular cycle, speeds slightly (2.8s) only when sound effect (not meme) plays then returns regular, still staring avatar scary so never still. In plain terms, the Super Muse 3 avatar sits bigger in the bottom-right corner and never sits still, because a still staring avatar is scary; it leans into a very slow horizontal turn that it never completes, narrowing only by perspective, so the picture is never stretched, squashed, slid, or swayed up and down, and it never grows past its original size. Episode 01 and episode 02 are the redo priority with the approved avatar animation, because episode 01 previously had a still avatar, so episode 01 is redone too, and both episodes are finished and shown one by one before the rest of the videos.
+
 ## Current everything (updated 2026-12-15)
 - Full workflow below. Sounds: [SOUNDS.md](SOUNDS.md), all triggers + sound effect optimization. Memes: [MEMES-100.md](MEMES-100.md), 100 popular memes, NO SOUND, NO FADE. Scanner: [sound-scan.py](sound-scan.py), listen check whole video.
 
@@ -35,7 +41,28 @@
 17. Titles file with every batch.
 Bottom of this workflow: IMPORTANT DETAILS CANT FORGET, all of the above.
 
+## EXTRA DETAILS
+
+- Every video is built around one topic only, because a short video about two random topics makes no sense and cannot carry one clear thumbnail.
+- The opening hook is black and white, lasts about thirteen seconds, zooms slowly from 1.0x to about 1.35x, carries bottom pop-up subtitles, and must land on actual speech rather than silence, so the builder refuses a mostly silent hook instead of shipping it.
+- Silence is removed from the recording and is never created, because creating silence would undo the whole point of removing it.
+- Bad words are cut and replaced with the Dolphin sound a little lower than Git-FED's voice while the subtitles keep the word, and moderator talk is cut only when Git-FED asks for it by saying Muse3.
+- Every sound effect is measured against the other sounds and against Git-FED's voice, and any sound that plays above his voice fails, is lowered, and is measured again.
+- The subscribe GIF plays at the start, the Fast Whoosh plays on the intro and the outro, and the subscribe chime always plays at its full length of 1.72 seconds and is never shortened.
+- The subtitles are bottom pop-up subtitles in the bottom center, shown word by word with the current word in bright yellow, and they stay clear of the chat, the avatar, the cards, and the memes.
+- The live chat has a transparent background, is full from the first frame, pops in at the bottom and scrolls up, never comes near the subtitles, and never appears on the hook or the intro.
+- The avatar rule is the approved avatar-test-6 animation: Super Muse 3 avatar bigger bottom-right, very slow NONSTOP slight horizontal fake flip like about to turn left/right but does not complete turn, clearly 2D, perspective narrowing, NO stretching/squashing/sliding/vertical sway, never exceeds original bounds, 4s regular cycle, speeds slightly (2.8s) only when sound effect (not meme) plays then returns regular, still staring avatar scary so never still.
+- Pop-up cards appear four times every two minutes in the original test style, with a bold filled icon, a thick border, huge text, and no animation, and they never compete with a meme on screen.
+- Memes are an equal mix of meme clips and meme images at the same pop-up size in the center of the screen at 720x540, with no borders, no sound, and no fade, while Git-FED's voice keeps going underneath.
+- A meme never overlaps another meme or anything else, never plays back to back with the last one, waits at least 7.5 seconds after the last meme ends, must play by 30 seconds, and triggers only on exact match words that mean exactly what the meme means.
+- Nothing ends abruptly, so the main video fades at the end, the advertisement fades in and out, and the audio fades out over the final seconds instead of cutting to silence.
+- The spoken summary is Muse's own opinion rather than a summary read aloud, and the card shows the true statements number and the false statements number, where the trustworthy score is the true number minus the false number.
+- Git-FED's end card outro plays after the advertisement on every video and on every test video, because no test is complete without its outro.
+- The finished video is listened to as a whole with the sound scanner, any silent stretch over two seconds fails, the level numbers are shown in the report, and Git-FED is shown the videos one by one with a titles file for every batch.
+- Episode 01 and episode 02 are the redo priority with the approved avatar animation, because episode 01 previously had a still avatar, so episode 01 is redone too, and both episodes are finished and shown one by one before the rest of the videos.
+
 ## IMPORTANT DETAILS CANT FORGET
+These are the details that must never be forgotten, written out in full sentences so the workflow can be followed exactly as Git-FED approved it.
 - One topic per video, never blend topics.
 - Hook: black and white, slow zoom across the full hook, bottom pop-up subtitles on the hook, hook must land on speech not silence, builder refuses a silent/mostly-silent hook, hook sound checked.
 - Remove silence, NEVER create silence. Creating silence means the workflow was not followed.
@@ -167,6 +194,7 @@ Every video opens with three parts, in order. Nothing else in YouFlow 1 changes,
 - The Dec 5 video about Charles fuck up (Penguinz0 and the Andy Pants situation) was one video, not a podcast.
 
 ## IMPORTANT DETAILS CANT FORGET
+These are the details that must never be forgotten, written out in full sentences so the workflow can be followed exactly as Git-FED approved it.
 - One topic per video, never blend topics.
 - Hook: black and white, slow zoom across the full hook, bottom pop-up subtitles on the hook, hook must land on speech not silence, builder refuses a silent/mostly-silent hook, hook sound checked.
 - Remove silence, NEVER create silence. Creating silence means the workflow was not followed.
