@@ -224,6 +224,7 @@ These are the details that must never be forgotten, written out in full sentence
 - Titles with every batch: one good YouTube title per video in a TITLES file in the same Drive folder as the videos.
 - Follow the workflow for ALL test videos, no shortcuts, full YouFlow 1 every time, outros included.
 - Show the updated workflow every change: every workflow change, even the slightest, show Git-FED the entire updated workflow top to bottom without him asking.
+- Episode 01 and episode 02 are the redo priority with the approved avatar animation, because episode 01 previously had a still avatar, so episode 01 is redone too, and both episodes are finished and shown one by one before the rest of the videos.
 
 ---
 
