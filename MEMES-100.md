@@ -1,6 +1,6 @@
 # 100 Memes Based on Git-FED and His Transcripts
 
-Not popularity. Sense first: meme meaning matches what he is saying, lands on that word. Center, silent, no fade, equal images and clips, clear of subtitles, no competing cards.
+Not popularity. Sense first: trigger on exact match words only, meme meaning must exactly match the words Git-FED is saying at that exact second, lands on that word. Memes CENTER bigger 720x540 centered at x=600, y=230, NO BORDERS (crop-fill, never pad, trim baked-in border bars, remove/replace any meme whose border cannot be fixed), equal meme clips and meme images, cannot overlap each other or anything, timing 7.5-30 seconds (7.5s clear gap, chance grows, must play by 30s, exact trigger second), clear of subtitles, no competing pop-up cards, silent, no fade, hard in/out, voice keeps going.
 
 Topics from transcripts: student loans, credit, plasma, Roadie, Batman, Black Clover, xQc game, SNL, Jim Carrey, police resigned, Ethan Hila, Nextdoor, Linda driver, Boys Marvel, Muse editor, FED-13. Phrases: you know, long story short, apparently, crazy, nuts.
 
