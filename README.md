@@ -15,7 +15,7 @@
 ### Full workflow, short form
 0. Hook black and white, slow zoom, subtitles, lands on speech not silence, builder refuses silent hook, sound checked.
 1. Remove silence, never create silence.
-2. Bad words cut, Dolphin, subtitles keep word.
+2. Bad words cut, Dolphin a little lower than voice (VOL 0.82, about -26.4 LUFS, below voice), subtitles keep word.
 3. Moderator talk cut.
 4. SOUND EFFECT OPTIMIZATION: ALL sounds, no sound significantly higher than the other sounds, none significantly higher than Git-FED voice. All sound effects same volume as his voice or lower, never overtake his voice.
 5. Subscribe GIF at start.
@@ -32,6 +32,17 @@
 16. Show Git-FED one by one, no upload until pass.
 17. Titles file with every batch.
 
+## IMPORTANT DETAILS CANT FORGET
+- Memes CENTER, final: equal meme clips and meme images (example 5 clips, 5 images), both same pop-up size CENTER screen (480x360 centered at x=720, y=300 on 1920x1080).
+- Follow the workflow for ALL test videos, no shortcuts, full YouFlow 1 every time.
+- Listen proof every video: sound scanner listens to the whole finished video, numbers at hook/intro/main/middle/end/summary/ad/end card in the report, silent stretch over 2 seconds = FAIL, listen again after any fix with new numbers. No proof shown = not done.
+- No competing pop-up cards: get rid of the other pop-up card while memes are on screen, drop or retime cards so nothing competes with the memes.
+- Nothing overlapping, ever: no meme over a pop-up card, no card over a meme, no overlap with chat, avatar, or subtitles.
+- Clear of the subtitles: memes never touch or cover the subtitle line.
+- Equal images and clips: equal amount of meme images and playable meme clips, both same pop-up size.
+- Silent, no fade: memes NO SOUND, NO FADE in or out, hard in and out, voice keeps going.
+- Dolphin a little lower than voice: bad words cut, Dolphin censor a little lower than Git-FED voice, never louder than his voice (builder VOL dolphin 0.82, about -26.4 LUFS, below voice about -25.84 LUFS integrated), subtitles keep the word.
+- Show the updated workflow every change: every workflow change, even the slightest, show Git-FED the entire updated workflow top to bottom without him asking.
 
 ## ONE TOPIC ONLY — THIS IS A BIG DEAL
 Every video is ONE topic only. Never blend 2 random topics into one video. Never chop 2 topics into one episode. A video under 10 minutes with more than one topic makes no sense at all. YouTube's algorithm is tricky, a podcast can be more than one topic, a short video cannot. If a source segment covers two topics, split it into two videos, one topic each. This rule sits at the top of YouFlow 1 because it outranks everything below it. (Git-FED, 2026-12-05 ~09:55 EST. Raised because the Dec 4 batch merged topics in several episodes, including episode 10, NPC Videos and Top Muse AI Agent Projects, and the Nov 30 batch merged two topics in episode 8.)
@@ -101,7 +112,7 @@ Every video opens with three parts, in order. Nothing else in YouFlow 1 changes,
 ## YouFlow 1 — the steps, in order
 
 1. Remove silence. NEVER create silence. Creating silence means the workflow was not followed.
-2. Remove bad words: cut them, replace with the SpongeBob Dolphin Censor. Subtitles keep the word, only the audio gets the Dolphin.
+2. Remove bad words: cut them, replace with the SpongeBob Dolphin Censor, Dolphin a little lower than Git-FED voice, never louder than his voice (builder VOL dolphin 0.82, about -26.4 LUFS, below voice about -25.84 LUFS integrated). Subtitles keep the word, only the audio gets the Dolphin.
 3. Cut out parts where he talks to Muse like a moderator.
 4. Sounds: Dolphin for bad words, Bonk only when making fun of himself or someone, at most ONE bonk per minute of video, a 5 minute video gets up to 5 bonks, a 10 minute video up to 10, Man What for criminal activity (murder, killed, kill, arrested), GTA Wasted for death, someone got shot, or someone passed away, NEVER for minors, EVER. No thud, thud is banned. Ten new sounds (Git-FED Dec 11, 2026): Cinematic Boom on "this is not good at all" (max about 3 per video, once per 60 minutes), We'll Be Right Back on "I'll be right back" lines, Dial Up Internet on thinking really hard, Why You Always Lying when he calls someone a liar, FF Victory Fanfare on the end card, Nope on something he would not partake in, Rizz on someone attractive or romantic, Cartoon Running on someone running or escaping, Metal Gear Alert on something concerning, Dun Dun Dun on a big troublesome reveal. Dislike sound (Dec 12, 2026) when he talks about someone he dislikes, as often as it fits, no tight cap, boosted to match speech because the file is quiet, then volume DOWN 25% from the loudness-matched level (Git-FED Dec 12, 2026 ~21:04 EST; target about -26.5 LUFS instead of -24, it is an abrupt unknown sound and should bother people less). SOUND LOUDNESS (Git-FED Dec 12, 2026): every sound file gets loudness-matched to sit under his speech before mixing. Flat volume is not enough, some downloads are mastered hot and blast over his voice. SOUND VS VOICE LOUDNESS (Git-FED Dec 13, 2026 ~18:52 EST): measure every sound effect loudness against Git-FED voice loudness, numbers side by side in the report (sound LUFS/dB vs voice LUFS/dB). Any sound louder than his voice = FAIL, lower it until it sits under his voice, then measure again. Dun Dun Dun specifically checked every time it fires, it was still too loud Dec 13. No sound ships unmeasured. SOUND EFFECT OPTIMIZATION DEFINITION (Git-FED Dec 14, 2026 ~07:06 EST): no sound should be significantly higher than the other sounds, and none of them should be significantly higher than Git-FED voice. That is what sound effect optimization means: every sound measured against the other sounds and against his voice, any sound significantly higher than the others or significantly higher than him = FAIL, lower it and measure again. SOUND SAME OR LOWER THAN VOICE (Git-FED Dec 14, 2026 ~18:14 EST): all sound effects must be the same volume as Git-FED voice or lower, never higher, never overtake his voice at all. Any sound effect above his voice = FAIL, lower it to his voice level or below and measure again. This is stricter than the old significantly-higher wording: same or lower, no exceptions. WORD-SCAN ALL SOUNDS (Git-FED Dec 12, 2026): new sounds get word scans like Man What does, running/run/escape/fleeing for Cartoon Running and so on, then judgment only checks the moment fits. Judgment-only placement missed "Running back to Israel" in Dec 11 ep07. Minimum 20 seconds between sounds, never stacked. NO MEME CLIPS WITH SOUND, EVER (scrapped Dec 11, 2026). LEO AND SPIDER-MAN MEMES (Git-FED Dec 14, 2026 ~10:04 EST): Leo and Spider-Man memes are allowed WITH NO SOUND, NO FADE, hard in and out, his voice keeps going underneath. Silent meme only, never meme audio, never fading a meme in or out.
 5. His subscribe GIF at the start, subsribe-youtube.gif, scale=600:-2. Never subscribe-animated.gif.
@@ -130,3 +141,15 @@ Every video opens with three parts, in order. Nothing else in YouFlow 1 changes,
 - Every report must list every sound, used vs not used, even if a sound was not used.
 - He records in one take. NEVER suggest clicking record and stop record, it breaks his train of thought. Speed of the edit is not relevant. The Dec 1 halving plan is dead, do not raise it again.
 - The Dec 5 video about Charles fuck up (Penguinz0 and the Andy Pants situation) was one video, not a podcast.
+
+## IMPORTANT DETAILS CANT FORGET
+- Memes CENTER, final: equal meme clips and meme images (example 5 clips, 5 images), both same pop-up size CENTER screen (480x360 centered at x=720, y=300 on 1920x1080).
+- Follow the workflow for ALL test videos, no shortcuts, full YouFlow 1 every time.
+- Listen proof every video: sound scanner listens to the whole finished video, numbers at hook/intro/main/middle/end/summary/ad/end card in the report, silent stretch over 2 seconds = FAIL, listen again after any fix with new numbers. No proof shown = not done.
+- No competing pop-up cards: get rid of the other pop-up card while memes are on screen, drop or retime cards so nothing competes with the memes.
+- Nothing overlapping, ever: no meme over a pop-up card, no card over a meme, no overlap with chat, avatar, or subtitles.
+- Clear of the subtitles: memes never touch or cover the subtitle line.
+- Equal images and clips: equal amount of meme images and playable meme clips, both same pop-up size.
+- Silent, no fade: memes NO SOUND, NO FADE in or out, hard in and out, voice keeps going.
+- Dolphin a little lower than voice: bad words cut, Dolphin censor a little lower than Git-FED voice, never louder than his voice (builder VOL dolphin 0.82, about -26.4 LUFS, below voice about -25.84 LUFS integrated), subtitles keep the word.
+- Show the updated workflow every change: every workflow change, even the slightest, show Git-FED the entire updated workflow top to bottom without him asking.
