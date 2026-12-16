@@ -322,3 +322,45 @@ These are the details that must never be forgotten, written out in full sentence
 - Images: NotebookLM is where he gets most of his images from.
 
 **Status / notes:** Set Nov 30, 2026.
+
+
+## Immediate workflow order Dec 15 2026
+Never remove anything from workflow. No workers, main agent does work. Every workflow change updates cache fingerprint and clears prebuilt caches. Progress doing ETA next task, reports cannot be same.
+
+## Workflow v.2.0, edit 11, Dec 16 2026
+Workflow v.2.0, edit 11 is shit is not a curse word to be censored.
+Full workflow in immediate order with nothing else removed:
+1. Never remove anything from the workflow except by your direct order.
+2. Number each new workflow edit starting now.
+3. This is workflow v.2.0.
+4. Every new workflow version replaces me, all workers, and prebuilt stuff to match the new workflow, only replace workers if needed, old workers okay if current videos do not need new workers, all workers replaced and updated at end of all workdays automatically.
+5. Workers must follow the current version.
+6. Every new workflow change updates cache fingerprint and clears prebuilt caches before building.
+7. Keep cache in Google Drive.
+8. Parallel builds.
+9. Progress reports by me, only what I am doing, ETA, and next task, reports cannot be the same.
+10. Two commercials alternating one per video, odd episodes commercial one Git site and even episodes commercial two It Speaks.
+11. Avatar perspective fake horizontal flip sway, never stretches, very slow nonstop, speeds up slightly only when a sound effect plays.
+12. Memes center bigger, no borders, equal images and clips, timing 7.5 to 30, silent, no fade, clear subtitles, nothing overlapping.
+13. Hook zoom, subtitles, lands on speech not silence, builder refuses silent hook.
+14. Remove silence, never create silence.
+15. Bad words Dolphin, a little lower than your voice, shit is not censored.
+16. Cut only when you ask saying Muse3.
+17. SOUND EFFECT OPTIMIZATION: no sound significantly higher than others, none significantly higher than you, same volume as voice or lower, never overtake voice.
+18. Subscribe GIF.
+19. Whoosh, chime.
+20. Subtitles.
+21. Chat, cards.
+22. End fade.
+23. TTS opinion, true/false numbers, trustworthy score, ad.
+24. End card outro, all tests include outros.
+25. LISTEN CHECK whole video.
+26. Listen again after fix.
+27. Eyes plus sound.
+28. PROOF number, title, sound numbers, Drive link.
+29. Show you one by one.
+30. Titles.
+
+IMPORTANT DETAILS CANT FORGET
+- Cache: every workflow change forces fresh rebuild, no old prebuilt episodes, cache saved in Google Drive.
+- Shit is not a curse word to be censored, no Dolphin on shit in future builds.
