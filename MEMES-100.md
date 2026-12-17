@@ -233,3 +233,9 @@ Rules now: memes in context only, matched to speech and topic theme, exact trigg
 - Mount Olympus - mythology meme
 - gaming - game meme
 - zodiac - zodiac meme
+
+---
+
+## Meme minimum update 2026-12-17 14:13 EST
+
+Edit 41, workflow v5.0: minimum 10 memes per video replaces the minimum 5. Workers must go get missing or loose memes off the internet and add them. No out-of-context memes, no skipping.
