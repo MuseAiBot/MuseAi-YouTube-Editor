@@ -144,3 +144,92 @@ Sounds list exists: `sounds-definitive-list.md`, files in `sfx-his-only/` (23 fi
 
 Banned, never trigger: thud, Vine boom, record scratch, bruh, Pokemon pack, Popular Pack, old Man sound, banned subscribe GIF.
  MEMES BIGGER + NO BORDERS (Git-FED Dec 15, 2026): memes BIGGER center 720x540 at x=600, y=230 on 1920x1080 (poor vision, daylight), clear of subtitles. NO BORDERS: crop-fill, never pad; trim baked-in border bars from the meme source first, then crop-fill the box. Double/triple check every meme frame (start, middle, end) for borders before done. A meme whose border cannot be fixed gets removed/replaced, never shipped with a border.
+
+---
+
+## Meme additions 2026-12-17 daily update
+
+Rules now: memes in context only, matched to speech and topic theme, exact trigger word, never random, never out of context, never robotic timed, never a generic placeholder. If no meme matches, no meme plays, and missing or loose matches are fetched off the internet and added (Edit 38). Every video minimum 5 memes (Edit 39). Same meme never in a row, duplicates allowed otherwise, no same memes across 3 videos in a row unless a part 1/2/3 series. All memes saved in Drive for reuse, library building past 100 toward 1000+. Silent, no fade, hard in/out, CENTER pop-up size, no borders, clear of subtitles.
+
+### Outside clips added 2026-12-16 evening, library 101-115 (15 files)
+- outside-ai-glitch.mp4 4544203 bytes
+- outside-ai-robot.mp4 36423 bytes
+- outside-back-in-my-day.mp4 98875 bytes
+- outside-boxing-ring.mp4 650185 bytes
+- outside-boxing-staredown.mp4 282170 bytes
+- outside-chef-kiss.mp4 160931 bytes
+- outside-computer-struggle.mp4 294073 bytes
+- outside-greek-gods.mp4 674236 bytes
+- outside-horoscope-stars.mp4 117302 bytes
+- outside-mewtwo-battle.mp4 240358 bytes
+- outside-olympus-game.mp4 279689 bytes
+- outside-two-factor.mp4 53055 bytes
+- outside-will-smith-spaghetti.mp4 383804 bytes
+- outside-zeus-lightning.mp4 2486947 bytes
+- outside-zodiac-wheel.mp4 688482 bytes
+
+### Episode-one context images (6 files)
+- animatrix-anime.jpg 118232 bytes
+- family-betrayal-greek.jpg 105591 bytes
+- game-mmorpg-player.jpg 137350 bytes
+- netflix-blood-of-zeus.jpg 866071 bytes
+- tv-shows-watching.jpg 65692 bytes
+- twitter-bird.jpg 13312 bytes
+
+### Internet memes collected v4.8 on 2026-12-17, saved for reuse (27 files)
+- arrested.jpg 64049 bytes
+- dating.jpg 270877 bytes
+- diapers.jpg 505655 bytes
+- expunged.jpg 787787 bytes
+- family.jpg 112518 bytes
+- felon-alt0.jpg 43870 bytes
+- felon-jail.jpg 43870 bytes
+- felon.jpg 56988 bytes
+- friends-alt0.jpg 158823 bytes
+- friends.jpg 146611 bytes
+- gangster-rapper.jpg 35572 bytes
+- internet.jpg 19872 bytes
+- jail.jpg 43870 bytes
+- marriage-alt0.jpg 357864 bytes
+- marriage.jpg 38603 bytes
+- mothers.jpg 135286 bytes
+- plumber.jpg 51742 bytes
+- podcast-alt0.jpg 39476 bytes
+- podcast.jpg 2038196 bytes
+- rapper-alt0.jpg 174845 bytes
+- security-guard.jpg 22156 bytes
+- social-media.jpg 272556 bytes
+- streamer-alt0.jpg 259503 bytes
+- streamer.jpg 192504 bytes
+- strip-club.jpg 84371 bytes
+- views.jpg 32103 bytes
+- walmart.jpg 86840 bytes
+
+### Topic dash universal meme choice (transcripts-list.md)
+
+# Topics
+
+## December 15
+- student loans - money meme
+- college - school meme
+- debt - money meme
+- bills - money meme
+- credit cards - money meme
+
+## December 16
+- Poetic Flacco - music meme
+- No Jumper - music meme
+- rappers - music meme
+- news - news meme
+- race - news meme
+
+## December 16 evening
+- Blood of Zeus - mythology meme
+- Netflix - show meme
+- TV shows - show meme
+- Greek mythology - mythology meme
+- family - family meme
+- betrayal - betrayal meme
+- Mount Olympus - mythology meme
+- gaming - game meme
+- zodiac - zodiac meme

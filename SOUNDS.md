@@ -45,3 +45,9 @@ Leo / Spider-Man and the 100 popular memes in MEMES-100.md: CENTER bigger 720x54
 
 ## Listen check
 sound-scan.py listens to the whole finished video: silence scan + levels at hook/intro/main/middle/end/summary/ad/end card. Silent stretch over 2s = FAIL. Listen again after any fix. Proof in every report: number, title, sound numbers, Drive link. Show Git-FED one by one, no upload until pass.
+
+---
+
+## Daily sync 2026-12-17
+
+24 of 24 sound files in sounds/ verified against the local sfx-his-only library, no new sounds today. Rule stands (workflow Edit 14, v2.3, 2026-12-16): no sound louder than Git-FED's voice, every sound measured, any sound above his voice fails, is lowered, and is measured again. Shit, bullshit, and shitty are not censored, no Dolphin on those words.

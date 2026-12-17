@@ -43,6 +43,19 @@ Configure ALL settings when titling. Never half-configured. Wrong settings on ol
 6. Category matched to content. Language English. Audience not made for kids. Paid promotion No. AI-use disclosure No. Comments on. Embedding allowed. Check every editor field before saving.
 7. Save and verify "All changes saved" for each video.
 
+## Thumbnails (Muse Image 2, Git-FED 2026-12-16)
+
+- Make the thumbnail with Muse Image 2 as a PNG. No WebP final.
+- Style: 2D animated, eye catching, epic, dense background, huge bold words.
+- Shorten the video title for the image. Few words only, and the words must fit inside the image.
+- Red mascot always in the image, 100% as provided, no edits or changes. Show his entire body, or hide his body behind the title words. Never leave him out.
+- Use all characters Git-FED provided for that image, entire face or body. Do not change eye colors.
+- Muse agent must match the exact cream Muse agent he provided. A wrong Muse agent is a failed thumbnail, redo it.
+- Check the finished PNG visually before showing it: mascot present and unedited, Muse agent correct, eye colors unchanged, short title fits, no mangled text.
+- Upload-ready export: also save a 1280 x 720 PNG under 2MB (phone app limit; desktop allows more) with a clear video-title filename. Keep the 2048 x 1152 original untouched. Verify dimensions and file size before showing it.
+- Approved examples 2026-12-16, PNG 2048 x 1152: `media-generation-fix-first-image-youtube-thumbn-0-ff30a185-7676-44d9-92c9-4446d9f0cc33.png` (plasma, fixed Muse agent) and `media-generation-2d-animated-eye-catching-epic-0-85f72f33-0ade-4cbc-9c32-f7be24cf46d8.png` (bank, final title I CONNECTED MUSE TO MY BANK; earlier bank versions superseded).
+- Show him the PNG. Uploading it in Studio still needs his order in the moment.
+
 ## Visibility and playlists
 
 - Episodes and other long-form: stay Draft. Add to existing playlist "MuseAi by Meta" (PLSSnruztcbvc). Always add episodes there, no matter what.
